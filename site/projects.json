@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-11-27T22:27:47.474050+00:00",
+  "synced_at": "2026-11-28T22:28:20.997219+00:00",
   "projects": [
     {
       "name": "2048",
@@ -179,6 +179,17 @@
         "xposed",
         "xposed-module"
       ]
+    },
+    {
+      "name": "amaildir",
+      "url": "https://github.com/LIghtJUNction/amaildir",
+      "description": "Asynchronous agent collaboration over a shared drive.",
+      "language": "Python",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-11-28T20:39:36Z",
+      "topics": []
     },
     {
       "name": "android-app-development",
@@ -552,7 +563,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T09:27:47Z",
+      "updated": "2026-11-28T15:39:09Z",
       "topics": []
     },
     {
@@ -714,7 +725,7 @@
       "url": "https://github.com/LIghtJUNction/coolapk-skills",
       "description": "从酷安技术资料整理的通用技能：版本、机型、操作、公开资源与证据边界；不分发原始采集数据",
       "language": "Other",
-      "stars": 4,
+      "stars": 5,
       "fork": false,
       "archived": false,
       "updated": "2026-11-15T11:55:28Z",
@@ -1263,7 +1274,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T22:28:11Z",
+      "updated": "2026-11-27T22:27:48Z",
       "topics": []
     },
     {
@@ -1596,7 +1607,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T22:35:01Z",
+      "updated": "2026-11-27T22:35:00Z",
       "topics": []
     },
     {
@@ -1657,7 +1668,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-27T18:28:45Z",
+      "updated": "2026-11-28T18:27:48Z",
       "topics": []
     },
     {
@@ -1785,7 +1796,7 @@
       "stars": 7,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T08:31:29Z",
+      "updated": "2026-11-28T18:06:55Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -1925,7 +1936,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T15:28:28Z",
+      "updated": "2026-11-28T20:33:38Z",
       "topics": []
     },
     {
@@ -2030,7 +2041,7 @@
       "stars": 26,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-27T20:01:58Z",
+      "updated": "2026-11-28T14:10:08Z",
       "topics": [
         "mcp",
         "oni"
@@ -2541,7 +2552,7 @@
       "stars": 6,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-27T20:43:52Z",
+      "updated": "2026-11-28T21:08:45Z",
       "topics": [
         "agent"
       ]
@@ -2711,7 +2722,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-27T18:22:03Z",
+      "updated": "2026-11-28T18:20:43Z",
       "topics": []
     },
     {
@@ -2810,7 +2821,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T20:51:25Z",
+      "updated": "2026-11-28T15:29:35Z",
       "topics": []
     },
     {
@@ -2876,7 +2887,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T17:00:39Z",
+      "updated": "2026-11-28T15:27:43Z",
       "topics": []
     },
     {
@@ -2895,10 +2906,10 @@
       "url": "https://github.com/LIghtJUNction/zconv",
       "description": "Microsecond-level AI Protocol Converter",
       "language": "Rust",
-      "stars": 1,
+      "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-27T20:08:34Z",
+      "updated": "2026-11-28T21:52:16Z",
       "topics": [
         "ai",
         "api",
@@ -3092,7 +3103,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T17:12:41Z",
+      "updated": "2026-11-28T15:30:35Z",
       "topics": []
     },
     {
@@ -3163,7 +3174,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-27T20:02:04Z",
+      "updated": "2026-11-28T20:31:02Z",
       "topics": []
     },
     {
@@ -3218,7 +3229,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T19:09:56Z",
+      "updated": "2026-11-28T15:27:59Z",
       "topics": []
     },
     {
@@ -3284,7 +3295,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T16:33:41Z",
+      "updated": "2026-11-28T15:32:57Z",
       "topics": [
         "android",
         "computer-use",
