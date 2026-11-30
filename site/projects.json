@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-11-29T22:28:03.236852+00:00",
+  "synced_at": "2026-11-30T22:29:30.652175+00:00",
   "projects": [
     {
       "name": "2048",
@@ -662,7 +662,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T03:30:04Z",
+      "updated": "2026-11-30T03:30:43Z",
       "topics": []
     },
     {
@@ -778,6 +778,17 @@
       "fork": false,
       "archived": false,
       "updated": "2026-11-24T00:09:17Z",
+      "topics": []
+    },
+    {
+      "name": "decksplice",
+      "url": "https://github.com/LIghtJUNction/decksplice",
+      "description": "Xbox Series compatibility layer with a Linux launcher for Proton. No game files included.",
+      "language": "Rust",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-11-30T13:20:56Z",
       "topics": []
     },
     {
@@ -1285,7 +1296,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T22:28:22Z",
+      "updated": "2026-11-29T22:28:04Z",
       "topics": []
     },
     {
@@ -1302,12 +1313,12 @@
     {
       "name": "Jlib",
       "url": "https://github.com/LIghtJUNction/Jlib",
-      "description": "Peter Han's mods for Oxygen Not Included",
+      "description": "Oxygen Not Included prerequisite mods (experimental version)",
       "language": "C#",
       "stars": 0,
       "fork": true,
       "archived": false,
-      "updated": "2026-11-20T00:50:43Z",
+      "updated": "2026-11-30T13:02:05Z",
       "topics": []
     },
     {
@@ -1618,7 +1629,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T22:34:42Z",
+      "updated": "2026-11-29T22:35:09Z",
       "topics": []
     },
     {
@@ -1629,7 +1640,7 @@
       "stars": 238,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T10:31:06Z",
+      "updated": "2026-11-30T08:13:11Z",
       "topics": [
         "recipkg"
       ]
@@ -1642,7 +1653,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T10:27:52Z",
+      "updated": "2026-11-30T07:29:12Z",
       "topics": []
     },
     {
@@ -1679,7 +1690,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-29T18:28:21Z",
+      "updated": "2026-11-30T18:31:09Z",
       "topics": []
     },
     {
@@ -1846,7 +1857,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T20:07:31Z",
+      "updated": "2026-11-30T00:17:09Z",
       "topics": [
         "sing-box"
       ]
@@ -1940,6 +1951,28 @@
       "topics": []
     },
     {
+      "name": "nvdriver",
+      "url": "https://github.com/LIghtJUNction/nvdriver",
+      "description": "aur:nvdriver-git",
+      "language": "Rust",
+      "stars": 1,
+      "fork": true,
+      "archived": false,
+      "updated": "2026-11-30T21:29:57Z",
+      "topics": []
+    },
+    {
+      "name": "nvdriver-firmware",
+      "url": "https://github.com/LIghtJUNction/nvdriver-firmware",
+      "description": "Versioned NVIDIA GSP firmware archives for nvdriver",
+      "language": "Shell",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-11-30T21:32:45Z",
+      "topics": []
+    },
+    {
       "name": "oh-my-ztty",
       "url": "https://github.com/LIghtJUNction/oh-my-ztty",
       "description": "A lean, AI-native Linux terminal suite built on Project Z",
@@ -1969,7 +2002,7 @@
       "stars": 0,
       "fork": true,
       "archived": false,
-      "updated": "2026-10-25T17:25:14Z",
+      "updated": "2026-11-30T20:59:18Z",
       "topics": []
     },
     {
@@ -2049,10 +2082,10 @@
       "url": "https://github.com/LIghtJUNction/OniMods",
       "description": "oxygen not included",
       "language": "C#",
-      "stars": 26,
+      "stars": 27,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T14:10:08Z",
+      "updated": "2026-11-30T13:11:54Z",
       "topics": [
         "mcp",
         "oni"
@@ -2693,6 +2726,17 @@
       ]
     },
     {
+      "name": "VIctory-NVIDIA",
+      "url": "https://github.com/LIghtJUNction/VIctory-NVIDIA",
+      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+      "language": "Other",
+      "stars": 0,
+      "fork": true,
+      "archived": false,
+      "updated": "2026-11-30T13:17:49Z",
+      "topics": []
+    },
+    {
       "name": "video-work-api",
       "url": "https://github.com/LIghtJUNction/video-work-api",
       "description": "video-work-api",
@@ -2733,7 +2777,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-29T18:21:19Z",
+      "updated": "2026-11-30T18:24:35Z",
       "topics": []
     },
     {
