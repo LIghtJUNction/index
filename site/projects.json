@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-11-30T22:29:30.652175+00:00",
+  "synced_at": "2026-12-01T22:31:49.895126+00:00",
   "projects": [
     {
       "name": "2048",
@@ -611,6 +611,23 @@
       "topics": []
     },
     {
+      "name": "cae",
+      "url": "https://github.com/LIghtJUNction/cae",
+      "description": "Control Anything Engineering: control any software with code via two MCP tools (search + execute) and awaitable events",
+      "language": "JavaScript",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-01T18:27:55Z",
+      "topics": [
+        "agent-skill",
+        "automation",
+        "code-mode",
+        "mcp",
+        "modding"
+      ]
+    },
+    {
       "name": "CCBaga",
       "url": "https://github.com/LIghtJUNction/CCBaga",
       "description": "",
@@ -778,17 +795,6 @@
       "fork": false,
       "archived": false,
       "updated": "2026-11-24T00:09:17Z",
-      "topics": []
-    },
-    {
-      "name": "decksplice",
-      "url": "https://github.com/LIghtJUNction/decksplice",
-      "description": "Xbox Series compatibility layer with a Linux launcher for Proton. No game files included.",
-      "language": "Rust",
-      "stars": 1,
-      "fork": false,
-      "archived": false,
-      "updated": "2026-11-30T13:20:56Z",
       "topics": []
     },
     {
@@ -1137,7 +1143,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T13:50:33Z",
+      "updated": "2026-12-01T15:02:04Z",
       "topics": []
     },
     {
@@ -1296,7 +1302,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-29T22:28:04Z",
+      "updated": "2026-11-30T22:29:31Z",
       "topics": []
     },
     {
@@ -1629,7 +1635,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-29T22:35:09Z",
+      "updated": "2026-11-30T22:35:10Z",
       "topics": []
     },
     {
@@ -1690,7 +1696,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-30T18:31:09Z",
+      "updated": "2026-12-01T18:37:36Z",
       "topics": []
     },
     {
@@ -1857,7 +1863,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-30T00:17:09Z",
+      "updated": "2026-12-01T20:29:44Z",
       "topics": [
         "sing-box"
       ]
@@ -1955,21 +1961,21 @@
       "url": "https://github.com/LIghtJUNction/nvdriver",
       "description": "aur:nvdriver-git",
       "language": "Rust",
-      "stars": 1,
+      "stars": 2,
       "fork": true,
       "archived": false,
-      "updated": "2026-11-30T21:29:57Z",
+      "updated": "2026-12-01T19:39:45Z",
       "topics": []
     },
     {
       "name": "nvdriver-firmware",
       "url": "https://github.com/LIghtJUNction/nvdriver-firmware",
       "description": "Versioned NVIDIA GSP firmware archives for nvdriver",
-      "language": "Shell",
+      "language": "Python",
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-30T21:32:45Z",
+      "updated": "2026-11-30T23:18:31Z",
       "topics": []
     },
     {
@@ -1980,7 +1986,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T20:33:38Z",
+      "updated": "2026-12-01T22:04:53Z",
       "topics": []
     },
     {
@@ -2085,7 +2091,7 @@
       "stars": 27,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-30T13:11:54Z",
+      "updated": "2026-12-01T18:43:12Z",
       "topics": [
         "mcp",
         "oni"
@@ -2330,7 +2336,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-27T20:02:04Z",
+      "updated": "2026-12-01T20:11:29Z",
       "topics": []
     },
     {
@@ -2593,10 +2599,10 @@
       "url": "https://github.com/LIghtJUNction/ssmcp",
       "description": "remote harness",
       "language": "Rust",
-      "stars": 6,
+      "stars": 7,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T21:08:45Z",
+      "updated": "2026-12-01T20:08:44Z",
       "topics": [
         "agent"
       ]
@@ -2777,7 +2783,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-30T18:24:35Z",
+      "updated": "2026-12-01T18:29:53Z",
       "topics": []
     },
     {
@@ -2931,7 +2937,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-22T06:10:17Z",
+      "updated": "2026-12-01T17:32:27Z",
       "topics": []
     },
     {
@@ -3229,7 +3235,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T20:31:02Z",
+      "updated": "2026-12-01T19:55:26Z",
       "topics": []
     },
     {
@@ -3317,7 +3323,7 @@
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T14:57:21Z",
+      "updated": "2026-12-01T21:49:57Z",
       "topics": []
     },
     {
