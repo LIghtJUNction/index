@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-01T22:31:49.895126+00:00",
+  "synced_at": "2026-12-03T22:33:32.853331+00:00",
   "projects": [
     {
       "name": "2048",
@@ -563,7 +563,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T15:39:09Z",
+      "updated": "2026-12-02T18:37:04Z",
       "topics": []
     },
     {
@@ -618,7 +618,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T18:27:55Z",
+      "updated": "2026-12-02T11:43:52Z",
       "topics": [
         "agent-skill",
         "automation",
@@ -690,7 +690,7 @@
       "stars": 0,
       "fork": true,
       "archived": false,
-      "updated": "2026-10-11T01:48:12Z",
+      "updated": "2026-12-02T12:28:48Z",
       "topics": []
     },
     {
@@ -701,7 +701,7 @@
       "stars": 0,
       "fork": true,
       "archived": false,
-      "updated": "2026-10-23T22:44:33Z",
+      "updated": "2026-12-02T12:26:02Z",
       "topics": []
     },
     {
@@ -745,7 +745,7 @@
       "stars": 7,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T13:44:56Z",
+      "updated": "2026-12-02T00:16:46Z",
       "topics": []
     },
     {
@@ -1302,7 +1302,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-30T22:29:31Z",
+      "updated": "2026-12-01T22:31:50Z",
       "topics": []
     },
     {
@@ -1445,7 +1445,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T14:35:11Z",
+      "updated": "2026-12-02T15:09:14Z",
       "topics": [
         "agent",
         "workflow"
@@ -1492,7 +1492,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-07-26T17:26:11Z",
+      "updated": "2026-12-02T14:18:41Z",
       "topics": []
     },
     {
@@ -1536,7 +1536,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-19T23:36:36Z",
+      "updated": "2026-12-02T14:46:04Z",
       "topics": []
     },
     {
@@ -1584,6 +1584,17 @@
       "topics": []
     },
     {
+      "name": "llm.asm",
+      "url": "https://github.com/LIghtJUNction/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "language": "Assembly",
+      "stars": 0,
+      "fork": true,
+      "archived": false,
+      "updated": "2026-12-03T20:53:02Z",
+      "topics": []
+    },
+    {
       "name": "LsposedModuleModel",
       "url": "https://github.com/LIghtJUNction/LsposedModuleModel",
       "description": "lsposed模块模板",
@@ -1617,17 +1628,6 @@
       "topics": []
     },
     {
-      "name": "magicbox",
-      "url": "https://github.com/LIghtJUNction/magicbox",
-      "description": "Rust proxy core with TOML configuration, encrypted DNS and scoped TCP forwarding",
-      "language": "Rust",
-      "stars": 1,
-      "fork": false,
-      "archived": false,
-      "updated": "2026-11-26T07:08:54Z",
-      "topics": []
-    },
-    {
       "name": "MagicMihomo",
       "url": "https://github.com/LIghtJUNction/MagicMihomo",
       "description": "MagicNet-mihomo",
@@ -1635,7 +1635,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-30T22:35:10Z",
+      "updated": "2026-12-01T22:37:25Z",
       "topics": []
     },
     {
@@ -1643,10 +1643,10 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Consciously set all groups to block",
       "language": "Python",
-      "stars": 238,
+      "stars": 240,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-30T08:13:11Z",
+      "updated": "2026-12-03T15:25:08Z",
       "topics": [
         "recipkg"
       ]
@@ -1659,18 +1659,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-30T07:29:12Z",
-      "topics": []
-    },
-    {
-      "name": "magicnet-astra-pro",
-      "url": "https://github.com/LIghtJUNction/magicnet-astra-pro",
-      "description": "A small KAM Android proxy module with shell management and a native WebUI",
-      "language": "Python",
-      "stars": 2,
-      "fork": false,
-      "archived": false,
-      "updated": "2026-11-26T08:17:32Z",
+      "updated": "2026-12-03T09:26:40Z",
       "topics": []
     },
     {
@@ -1696,7 +1685,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T18:37:36Z",
+      "updated": "2026-12-03T18:36:32Z",
       "topics": []
     },
     {
@@ -1824,7 +1813,7 @@
       "stars": 7,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-29T08:14:11Z",
+      "updated": "2026-12-02T13:08:01Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -1959,23 +1948,12 @@
     {
       "name": "nvdriver",
       "url": "https://github.com/LIghtJUNction/nvdriver",
-      "description": "aur:nvdriver-git",
+      "description": "aur:nvdriver-git Adaptation is currently in progress. Please wait patiently until it is completed.",
       "language": "Rust",
       "stars": 2,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-01T19:39:45Z",
-      "topics": []
-    },
-    {
-      "name": "nvdriver-firmware",
-      "url": "https://github.com/LIghtJUNction/nvdriver-firmware",
-      "description": "Versioned NVIDIA GSP firmware archives for nvdriver",
-      "language": "Python",
-      "stars": 0,
-      "fork": false,
-      "archived": false,
-      "updated": "2026-11-30T23:18:31Z",
+      "updated": "2026-12-03T17:42:26Z",
       "topics": []
     },
     {
@@ -1986,7 +1964,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T22:04:53Z",
+      "updated": "2026-12-03T20:41:32Z",
       "topics": []
     },
     {
@@ -2091,7 +2069,7 @@
       "stars": 27,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T18:43:12Z",
+      "updated": "2026-12-02T12:12:33Z",
       "topics": [
         "mcp",
         "oni"
@@ -2336,7 +2314,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T20:11:29Z",
+      "updated": "2026-12-03T15:25:05Z",
       "topics": []
     },
     {
@@ -2437,7 +2415,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:55:55Z",
+      "updated": "2026-12-02T13:40:26Z",
       "topics": []
     },
     {
@@ -2525,7 +2503,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-25T02:29:33Z",
+      "updated": "2026-12-02T11:29:51Z",
       "topics": []
     },
     {
@@ -2595,6 +2573,17 @@
       "topics": []
     },
     {
+      "name": "ssharness",
+      "url": "https://github.com/LIghtJUNction/ssharness",
+      "description": "Local MCP service for terminal sessions, command jobs, and development tools",
+      "language": "Rust",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-03T21:35:49Z",
+      "topics": []
+    },
+    {
       "name": "ssmcp",
       "url": "https://github.com/LIghtJUNction/ssmcp",
       "description": "remote harness",
@@ -2602,7 +2591,7 @@
       "stars": 7,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T20:08:44Z",
+      "updated": "2026-12-03T22:33:26Z",
       "topics": [
         "agent"
       ]
@@ -2626,7 +2615,7 @@
       "stars": 0,
       "fork": true,
       "archived": false,
-      "updated": "2026-10-19T07:07:16Z",
+      "updated": "2026-12-02T12:23:05Z",
       "topics": []
     },
     {
@@ -2783,7 +2772,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T18:29:53Z",
+      "updated": "2026-12-03T18:28:09Z",
       "topics": []
     },
     {
@@ -2882,7 +2871,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T15:29:35Z",
+      "updated": "2026-12-02T11:53:05Z",
       "topics": []
     },
     {
@@ -2959,7 +2948,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T17:12:45Z",
+      "updated": "2026-12-02T14:04:50Z",
       "topics": []
     },
     {
@@ -2996,7 +2985,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T21:35:26Z",
+      "updated": "2026-12-02T12:20:28Z",
       "topics": []
     },
     {
@@ -3087,7 +3076,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-24T19:07:37Z",
+      "updated": "2026-12-02T13:33:43Z",
       "topics": []
     },
     {
@@ -3131,7 +3120,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-24T19:07:19Z",
+      "updated": "2026-12-02T12:32:54Z",
       "topics": []
     },
     {
@@ -3153,7 +3142,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T14:54:26Z",
+      "updated": "2026-12-02T14:32:11Z",
       "topics": []
     },
     {
@@ -3164,7 +3153,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T15:30:35Z",
+      "updated": "2026-12-02T13:02:27Z",
       "topics": []
     },
     {
@@ -3175,7 +3164,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T17:33:54Z",
+      "updated": "2026-12-02T11:43:55Z",
       "topics": [
         "linux",
         "memory-management",
@@ -3202,7 +3191,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-25T17:27:24Z",
+      "updated": "2026-12-02T12:28:13Z",
       "topics": []
     },
     {
@@ -3224,7 +3213,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T17:23:30Z",
+      "updated": "2026-12-02T12:23:14Z",
       "topics": []
     },
     {
@@ -3235,7 +3224,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T19:55:26Z",
+      "updated": "2026-12-03T16:58:28Z",
       "topics": []
     },
     {
@@ -3301,7 +3290,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T14:53:18Z",
+      "updated": "2026-12-02T12:50:08Z",
       "topics": []
     },
     {
@@ -3323,7 +3312,7 @@
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T21:49:57Z",
+      "updated": "2026-12-03T16:30:33Z",
       "topics": []
     },
     {
@@ -3356,7 +3345,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T15:32:57Z",
+      "updated": "2026-12-02T13:32:29Z",
       "topics": [
         "android",
         "computer-use",
