@@ -57,16 +57,37 @@ class UpdateTests(unittest.TestCase):
             self.assertEqual(target.read_bytes(), original)
 
     def test_build_only_publishes_site_files(self):
+        template = (update.ROOT / 'site/index.html').read_text(encoding='utf-8')
         with tempfile.TemporaryDirectory() as temp, patch.object(update, 'ROOT', Path(temp)):
             site = Path(temp) / 'site'
             site.mkdir()
-            for name in ('index.html', 'app.js', 'style.css'):
+            for name in ('app.js', 'style.css'):
                 (site / name).write_text('example')
-            (site / 'projects.json').write_text(json.dumps({'projects': [{}]}))
+            (site / 'index.html').write_text(template, encoding='utf-8')
+            original = repository('original')
+            original.update(description='<script> & "example"', topics=['rust'])
+            fork = repository('a-fork')
+            fork.update(fork=True, stargazers_count=1)
+            projects = update.normalize([fork, original], 'LIghtJUNction')
+            snapshot = {'projects': projects, 'synced_at': '2026-01-01T00:00:00+00:00'}
+            (site / 'projects.json').write_text(json.dumps(snapshot))
             (site / 'secret.txt').write_text('do not publish')
             update.build()
-            self.assertEqual({p.name for p in (Path(temp) / 'dist').iterdir()},
+            output = Path(temp) / 'dist'
+            self.assertEqual({p.name for p in output.iterdir()},
                              {'index.html', 'app.js', 'style.css', 'projects.json', '.nojekyll'})
+            page = (output / 'index.html').read_text(encoding='utf-8')
+            original_link = '<a href="https://github.com/LIghtJUNction/original">original</a>'
+            fork_link = '<a href="https://github.com/LIghtJUNction/a-fork">a-fork</a>'
+            self.assertLess(page.index(original_link), page.index(fork_link))
+            self.assertIn('data-fork hidden', page)
+            self.assertIn('id="count">01</span>', page)
+            self.assertIn('&lt;script&gt; &amp; &quot;example&quot;', page)
+            self.assertNotIn('<script> &', page)
+            self.assertIn('<option value="Other">Other</option>', page)
+            self.assertIn('同步于 2026-01-01', page)
+            self.assertNotIn('<!-- PROJECT_', page)
+            self.assertEqual(json.loads((output / 'projects.json').read_text()), snapshot)
 
 
 if __name__ == '__main__':
