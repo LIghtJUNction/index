@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-04T10:22:31.652942+00:00",
+  "synced_at": "2026-12-04T22:27:52.908272+00:00",
   "projects": [
     {
       "name": "2048",
@@ -139,7 +139,7 @@
       "url": "https://github.com/LIghtJUNction/AGENTS.md",
       "description": "The prompt with the best effect was identified through experimental testing.",
       "language": "Other",
-      "stars": 1,
+      "stars": 2,
       "fork": false,
       "archived": false,
       "updated": "2026-10-30T10:01:30Z",
@@ -758,7 +758,7 @@
       "stars": 7,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-02T00:16:46Z",
+      "updated": "2026-12-04T10:38:16Z",
       "topics": [
         "cli",
         "command-line",
@@ -803,17 +803,6 @@
       "fork": false,
       "archived": false,
       "updated": "2026-11-13T06:05:38Z",
-      "topics": []
-    },
-    {
-      "name": "dash.astrbot.men",
-      "url": "https://github.com/LIghtJUNction/dash.astrbot.men",
-      "description": "Astrbot Dashboard",
-      "language": "Vue",
-      "stars": 1,
-      "fork": false,
-      "archived": false,
-      "updated": "2026-11-24T00:09:17Z",
       "topics": []
     },
     {
@@ -876,7 +865,7 @@
       "url": "https://github.com/LIghtJUNction/douyin",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "language": "Rust",
-      "stars": 11,
+      "stars": 12,
       "fork": false,
       "archived": false,
       "updated": "2026-12-04T02:32:07Z",
@@ -1200,7 +1189,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T14:01:53Z",
+      "updated": "2026-12-04T10:47:24Z",
       "topics": [
         "webmcp"
       ]
@@ -1337,7 +1326,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T10:22:07Z",
+      "updated": "2026-12-04T10:22:32Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1745,7 +1734,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T06:36:21Z",
+      "updated": "2026-12-04T18:30:25Z",
       "topics": [
         "dns",
         "magicnet",
@@ -1919,7 +1908,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T20:29:44Z",
+      "updated": "2026-12-04T10:38:21Z",
       "topics": [
         "sing-box"
       ]
@@ -2017,10 +2006,10 @@
       "url": "https://github.com/LIghtJUNction/nvdriver",
       "description": "aur:nvdriver-git Adaptation is currently in progress. Please wait patiently until it is completed.",
       "language": "Rust",
-      "stars": 2,
+      "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-04T10:08:43Z",
+      "updated": "2026-12-04T14:06:29Z",
       "topics": []
     },
     {
@@ -2684,10 +2673,10 @@
       "url": "https://github.com/LIghtJUNction/ssmcp",
       "description": "Self-hosted MCP gateway and CLI for mounting MCP servers under URL prefixes and forwarding authenticated requests over HTTPS.",
       "language": "Rust",
-      "stars": 7,
+      "stars": 8,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T03:52:29Z",
+      "updated": "2026-12-04T19:25:21Z",
       "topics": [
         "agent",
         "cli",
@@ -2865,17 +2854,6 @@
       "fork": true,
       "archived": false,
       "updated": "2026-11-15T05:25:30Z",
-      "topics": []
-    },
-    {
-      "name": "x-quality-growth",
-      "url": "https://github.com/LIghtJUNction/x-quality-growth",
-      "description": "RISE: recursive X and GitHub growth experiments, based on X open-source ranking code and honest quality measurement",
-      "language": "Python",
-      "stars": 1,
-      "fork": false,
-      "archived": false,
-      "updated": "2026-12-04T06:28:45Z",
       "topics": []
     },
     {
@@ -3311,7 +3289,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T08:13:44Z",
+      "updated": "2026-12-04T21:08:16Z",
       "topics": []
     },
     {
@@ -3344,7 +3322,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-03T16:58:28Z",
+      "updated": "2026-12-04T10:39:11Z",
       "topics": []
     },
     {
@@ -3416,12 +3394,12 @@
     {
       "name": "ztok",
       "url": "https://github.com/LIghtJUNction/ztok",
-      "description": "Archived lossless compression using a ranked Gemma 4 vocabulary and Zstandard",
-      "language": "Rust",
+      "description": "Lossless file compression using model token ranks and Zstandard.",
+      "language": "Python",
       "stars": 0,
       "fork": false,
-      "archived": true,
-      "updated": "2026-11-25T22:21:11Z",
+      "archived": false,
+      "updated": "2026-12-04T17:48:12Z",
       "topics": []
     },
     {
