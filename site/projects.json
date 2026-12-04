@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-03T22:33:32.853331+00:00",
+  "synced_at": "2026-12-04T10:22:31.652942+00:00",
   "projects": [
     {
       "name": "2048",
@@ -392,15 +392,21 @@
     {
       "name": "asl-ksu",
       "url": "https://github.com/LIghtJUNction/asl-ksu",
-      "description": "AndroidSubSystem4GNU/Linux",
+      "description": "AndroidSubSystem4Linux runs a GNU/Linux userspace on rooted arm64 Android with Termux and Rurima.",
       "language": "Shell",
       "stars": 58,
       "fork": false,
       "archived": false,
       "updated": "2026-11-12T13:48:23Z",
       "topics": [
+        "android",
+        "android-root",
+        "arm64",
         "kam",
-        "kernelsu"
+        "kernelsu",
+        "linux",
+        "rurima",
+        "termux"
       ]
     },
     {
@@ -558,13 +564,20 @@
     {
       "name": "bilibilive",
       "url": "https://github.com/LIghtJUNction/bilibilive",
-      "description": "Native Bilibili streaming studio in Rust with CLI, MCP, zuse automation and zgpui.",
+      "description": "Rust 哔哩哔哩直播控制台，提供原生桌面、CLI、MCP 和 zuse 脚本入口。",
       "language": "Rust",
       "stars": 1,
       "fork": false,
       "archived": false,
       "updated": "2026-12-02T18:37:04Z",
-      "topics": []
+      "topics": [
+        "bilibili",
+        "cli",
+        "live-streaming",
+        "mcp",
+        "project-z",
+        "rust"
+      ]
     },
     {
       "name": "binance-cli",
@@ -740,13 +753,19 @@
     {
       "name": "coolapk-cli",
       "url": "https://github.com/LIghtJUNction/coolapk-cli",
-      "description": "Standalone Rust CLI for Coolapk — search, browse, authenticate and post with JSON output",
+      "description": "Rust command-line client for Coolapk (酷安). Search and browse content, sign in and publish posts with structured JSON output.",
       "language": "Rust",
       "stars": 7,
       "fork": false,
       "archived": false,
       "updated": "2026-12-02T00:16:46Z",
-      "topics": []
+      "topics": [
+        "cli",
+        "command-line",
+        "coolapk",
+        "json",
+        "rust"
+      ]
     },
     {
       "name": "coolapk-skills",
@@ -855,13 +874,21 @@
     {
       "name": "douyin",
       "url": "https://github.com/LIghtJUNction/douyin",
-      "description": "抖音非官方sdk/命令行工具",
+      "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "language": "Rust",
-      "stars": 8,
+      "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T09:38:01Z",
-      "topics": []
+      "updated": "2026-12-04T02:32:07Z",
+      "topics": [
+        "cli",
+        "data-export",
+        "douyin",
+        "douyin-cli",
+        "mcp",
+        "openapi",
+        "rust"
+      ]
     },
     {
       "name": "douyin-uid-filter",
@@ -1138,13 +1165,21 @@
     {
       "name": "geg",
       "url": "https://github.com/LIghtJUNction/geg",
-      "description": "Geg Embeds Gemma — offline semantic grep for local code and text with EmbeddingGemma 2",
+      "description": "Offline semantic search for local code and text. A grep-style Rust CLI with on-device EmbeddingGemma inference and optional repository indexing.",
       "language": "Rust",
       "stars": 2,
       "fork": false,
       "archived": false,
       "updated": "2026-12-01T15:02:04Z",
-      "topics": []
+      "topics": [
+        "cli",
+        "code-search",
+        "embeddinggemma",
+        "grep",
+        "local-ai",
+        "rust",
+        "semantic-search"
+      ]
     },
     {
       "name": "Glasmio",
@@ -1297,13 +1332,17 @@
     {
       "name": "index",
       "url": "https://github.com/LIghtJUNction/index",
-      "description": "自动更新的 GitHub 项目索引 · Searchable project directory",
+      "description": "LIghtJUNction 的开源项目目录 · Searchable GitHub project index for Rust, Linux, Android, AI and game modding.",
       "language": "Python",
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T22:31:50Z",
-      "topics": []
+      "updated": "2026-12-04T10:22:07Z",
+      "topics": [
+        "github-pages",
+        "open-source",
+        "project-directory"
+      ]
     },
     {
       "name": "intelligent",
@@ -1440,7 +1479,7 @@
     {
       "name": "LightFlow",
       "url": "https://github.com/LIghtJUNction/LightFlow",
-      "description": "is a programmable, node-based AI workflow engine built for developers. It enables orchestrating complex AI coding and automation pipelines via code-defined graphs, featuring native CLI tools and full Model Context Protocol (MCP) support.",
+      "description": "Code-defined AI workflow engine with node graphs, a developer CLI and Model Context Protocol (MCP) integration.",
       "language": "Rust",
       "stars": 1,
       "fork": false,
@@ -1448,7 +1487,12 @@
       "updated": "2026-12-02T15:09:14Z",
       "topics": [
         "agent",
-        "workflow"
+        "ai-agents",
+        "mcp",
+        "model-context-protocol",
+        "workflow",
+        "workflow-automation",
+        "workflow-engine"
       ]
     },
     {
@@ -1514,7 +1558,7 @@
       "stars": 3,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-24T20:14:42Z",
+      "updated": "2026-12-04T10:21:11Z",
       "topics": [
         "agent",
         "agent-skills",
@@ -1630,25 +1674,41 @@
     {
       "name": "MagicMihomo",
       "url": "https://github.com/LIghtJUNction/MagicMihomo",
-      "description": "MagicNet-mihomo",
+      "description": "面向 MagicNet 和 Android TUN 的 Mihomo 配置模板，包含 DNS 分流、规则集、节点分组和 Zashboard。",
       "language": "HTML",
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T22:37:25Z",
-      "topics": []
+      "updated": "2026-12-03T22:37:57Z",
+      "topics": [
+        "android",
+        "dns",
+        "magicnet",
+        "mihomo",
+        "tun",
+        "zashboard"
+      ]
     },
     {
       "name": "MagicNet",
       "url": "https://github.com/LIghtJUNction/MagicNet",
-      "description": "Consciously set all groups to block",
+      "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 240,
+      "stars": 241,
       "fork": false,
       "archived": false,
       "updated": "2026-12-03T15:25:08Z",
       "topics": [
-        "recipkg"
+        "android",
+        "android-root",
+        "apatch",
+        "dns",
+        "kernelsu",
+        "magisk",
+        "recipkg",
+        "sing-box",
+        "tailscale",
+        "traffic-routing"
       ]
     },
     {
@@ -1680,13 +1740,18 @@
     {
       "name": "MagicNetRules",
       "url": "https://github.com/LIghtJUNction/MagicNetRules",
-      "description": "Maintained, deduplicated and optimized sing-box rule sets for MagicNet",
+      "description": "Reproducible sing-box rule sets for MagicNet, with compiled SRS archives and source manifests.",
       "language": "Python",
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-03T18:36:32Z",
-      "topics": []
+      "updated": "2026-12-04T06:36:21Z",
+      "topics": [
+        "dns",
+        "magicnet",
+        "rule-set",
+        "sing-box"
+      ]
     },
     {
       "name": "MagicSingBox",
@@ -1808,7 +1873,7 @@
     {
       "name": "mechrevo-drivers",
       "url": "https://github.com/LIghtJUNction/mechrevo-drivers",
-      "description": "Unofficial MECHREVO Linux platform drivers, based on TUXEDO drivers, with stable upstream release sync",
+      "description": "Community Linux DKMS drivers for MECHREVO (机械革命) laptops, based on TUXEDO drivers. See the model-by-model support table.",
       "language": "Python",
       "stars": 7,
       "fork": false,
@@ -1817,7 +1882,9 @@
       "topics": [
         "dkms",
         "kernel-modules",
+        "laptop",
         "linux",
+        "linux-drivers",
         "mechrevo",
         "tuxedo"
       ]
@@ -1953,19 +2020,26 @@
       "stars": 2,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-03T17:42:26Z",
+      "updated": "2026-12-04T10:08:43Z",
       "topics": []
     },
     {
       "name": "oh-my-ztty",
       "url": "https://github.com/LIghtJUNction/oh-my-ztty",
-      "description": "A lean, AI-native Linux terminal suite built on Project Z",
+      "description": "Linux terminal suite with ztty, the zrun shell, optional Zsh presets, dotfile management and AI integration.",
       "language": "Python",
       "stars": 1,
       "fork": false,
       "archived": false,
       "updated": "2026-12-03T20:41:32Z",
-      "topics": []
+      "topics": [
+        "dotfiles",
+        "linux",
+        "project-z",
+        "shell",
+        "terminal",
+        "zsh"
+      ]
     },
     {
       "name": "ollama",
@@ -2055,24 +2129,31 @@
       "updated": "2026-11-19T23:37:10Z",
       "topics": [
         "csharp",
+        "game-testing",
         "headless",
         "modding",
         "oxygen-not-included",
+        "oxygen-not-included-mods",
         "testing"
       ]
     },
     {
       "name": "OniMods",
       "url": "https://github.com/LIghtJUNction/OniMods",
-      "description": "oxygen not included",
+      "description": "Oxygen Not Included mods and developer tools: OniMcp, the onim modding CLI, multiplayer tooling and experimental simulation work.",
       "language": "C#",
       "stars": 27,
       "fork": false,
       "archived": false,
       "updated": "2026-12-02T12:12:33Z",
       "topics": [
+        "csharp",
         "mcp",
-        "oni"
+        "modding",
+        "oni",
+        "oxygen-not-included",
+        "rust",
+        "steam-workshop"
       ]
     },
     {
@@ -2309,24 +2390,35 @@
     {
       "name": "project-z",
       "url": "https://github.com/LIghtJUNction/project-z",
-      "description": "Project Z coordinated source snapshots, dependency checks and integration workflows",
+      "description": "Project Z integration workspace for coordinating Rust libraries and native apps, auditing Git dependencies and tracking downstream impact.",
       "language": "Python",
       "stars": 1,
       "fork": false,
       "archived": false,
       "updated": "2026-12-03T15:25:05Z",
-      "topics": []
+      "topics": [
+        "cargo",
+        "dependency-management",
+        "developer-tools",
+        "project-z",
+        "rust"
+      ]
     },
     {
       "name": "project-z-site",
       "url": "https://github.com/LIghtJUNction/project-z-site",
-      "description": "Project Z — public project introduction and catalog.",
+      "description": "Searchable Project Z documentation for Rust libraries and native apps, with API guides, quickstarts and source links.",
       "language": "HTML",
       "stars": 1,
       "fork": false,
       "archived": false,
       "updated": "2026-11-26T07:14:09Z",
-      "topics": []
+      "topics": [
+        "developer-tools",
+        "documentation",
+        "project-z",
+        "rust"
+      ]
     },
     {
       "name": "Python-Type-Challenges",
@@ -2503,8 +2595,12 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-02T11:29:51Z",
-      "topics": []
+      "updated": "2026-12-04T02:30:57Z",
+      "topics": [
+        "agent-skills",
+        "codex",
+        "skills-directory"
+      ]
     },
     {
       "name": "skript-docs",
@@ -2586,14 +2682,21 @@
     {
       "name": "ssmcp",
       "url": "https://github.com/LIghtJUNction/ssmcp",
-      "description": "remote harness",
+      "description": "Self-hosted MCP gateway and CLI for mounting MCP servers under URL prefixes and forwarding authenticated requests over HTTPS.",
       "language": "Rust",
       "stars": 7,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-03T22:33:26Z",
+      "updated": "2026-12-04T03:52:29Z",
       "topics": [
-        "agent"
+        "agent",
+        "cli",
+        "mcp",
+        "mcp-gateway",
+        "mcp-server",
+        "model-context-protocol",
+        "rust",
+        "self-hosted"
       ]
     },
     {
@@ -2772,7 +2875,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-03T18:28:09Z",
+      "updated": "2026-12-04T06:28:45Z",
       "topics": []
     },
     {
@@ -2954,7 +3057,7 @@
     {
       "name": "zconv",
       "url": "https://github.com/LIghtJUNction/zconv",
-      "description": "Microsecond-level AI Protocol Converter",
+      "description": "Allocation-free Rust library for converting AI API requests, responses and streaming SSE events across protocols.",
       "language": "Rust",
       "stars": 2,
       "fork": false,
@@ -2963,7 +3066,13 @@
       "topics": [
         "ai",
         "api",
-        "api-gateway"
+        "api-gateway",
+        "llm",
+        "no-std",
+        "project-z",
+        "rust",
+        "sse",
+        "streaming"
       ]
     },
     {
@@ -3137,13 +3246,20 @@
     {
       "name": "zmcl",
       "url": "https://github.com/LIghtJUNction/zmcl",
-      "description": "A small native Minecraft launcher built on Project Z. XMCL feature parity is tracked explicitly.",
+      "description": "Native Minecraft Java launcher preview with instance management, Modrinth mods and modpacks, and Java runtime management.",
       "language": "Rust",
       "stars": 1,
       "fork": false,
       "archived": false,
       "updated": "2026-12-02T14:32:11Z",
-      "topics": []
+      "topics": [
+        "minecraft",
+        "minecraft-launcher",
+        "modpacks",
+        "modrinth",
+        "project-z",
+        "rust"
+      ]
     },
     {
       "name": "zmcpio",
@@ -3159,17 +3275,21 @@
     {
       "name": "zmem",
       "url": "https://github.com/LIghtJUNction/zmem",
-      "description": "Project Z pressure-aware Linux memory and swap manager. Rust, cgroup v2, zram, reversible system integration.",
+      "description": "Linux memory pressure and swap manager for zram, disk swap, cgroup v2 and bounded background work.",
       "language": "Rust",
       "stars": 0,
       "fork": false,
       "archived": false,
       "updated": "2026-12-02T11:43:55Z",
       "topics": [
+        "cgroups",
         "linux",
+        "linux-kernel",
         "memory-management",
+        "project-z",
         "rust",
-        "swap"
+        "swap",
+        "zram"
       ]
     },
     {
@@ -3191,7 +3311,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-02T12:28:13Z",
+      "updated": "2026-12-04T08:13:44Z",
       "topics": []
     },
     {
@@ -3307,13 +3427,23 @@
     {
       "name": "ztty",
       "url": "https://github.com/LIghtJUNction/ztty",
-      "description": "A lean no_std Rust terminal for Linux, built on Project Z.",
+      "description": "Native terminal emulator for Linux, macOS and Windows with a no_std Rust core. Linux sessions are accessible from the GUI, CLI and MCP.",
       "language": "Python",
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-03T16:30:33Z",
-      "topics": []
+      "updated": "2026-12-04T03:31:43Z",
+      "topics": [
+        "linux",
+        "macos",
+        "mcp",
+        "no-std",
+        "project-z",
+        "rust",
+        "terminal",
+        "terminal-emulator",
+        "windows"
+      ]
     },
     {
       "name": "ztuio",
@@ -3340,17 +3470,21 @@
     {
       "name": "zuse",
       "url": "https://github.com/LIghtJUNction/zuse",
-      "description": "Agent-native computer use shell and Rust library. Project Z: small core, native desktop control, MCP and human handoff.",
+      "description": "Programmable desktop automation for AI agents. A computer-use shell, Rust library and MCP server with window and browser backends.",
       "language": "Rust",
       "stars": 1,
       "fork": false,
       "archived": false,
       "updated": "2026-12-02T13:32:29Z",
       "topics": [
+        "ai-agents",
         "android",
+        "browser-automation",
         "computer-use",
+        "desktop-automation",
         "linux",
         "mcp",
+        "model-context-protocol",
         "project-z",
         "rust"
       ]
