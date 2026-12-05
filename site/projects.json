@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-05T12:50:38.192719+00:00",
+  "synced_at": "2026-12-05T22:28:08.915162+00:00",
   "projects": [
     {
       "name": "2048",
@@ -1326,7 +1326,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-05T12:50:15Z",
+      "updated": "2026-12-05T12:50:39Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1547,7 +1547,7 @@
       "stars": 3,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-05T12:47:45Z",
+      "updated": "2026-12-05T16:31:13Z",
       "topics": [
         "agent",
         "agent-skills",
@@ -1683,7 +1683,7 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 241,
+      "stars": 242,
       "fork": false,
       "archived": false,
       "updated": "2026-12-03T15:25:08Z",
@@ -1734,7 +1734,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-05T12:30:27Z",
+      "updated": "2026-12-05T18:28:14Z",
       "topics": [
         "dns",
         "magicnet",
@@ -2009,7 +2009,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-05T11:07:35Z",
+      "updated": "2026-12-05T22:24:44Z",
       "topics": []
     },
     {
@@ -2231,6 +2231,17 @@
       "fork": true,
       "archived": false,
       "updated": "2026-05-20T08:36:30Z",
+      "topics": []
+    },
+    {
+      "name": "p2mcp",
+      "url": "https://github.com/LIghtJUNction/p2mcp",
+      "description": "Bridge AI harness API requests to an MCP client",
+      "language": "Python",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-05T22:10:32Z",
       "topics": []
     },
     {
@@ -2662,9 +2673,9 @@
       "url": "https://github.com/LIghtJUNction/ssharness",
       "description": "Local MCP service for terminal sessions, command jobs, and development tools",
       "language": "Rust",
-      "stars": 1,
+      "stars": 0,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "updated": "2026-12-03T21:35:49Z",
       "topics": []
     },
@@ -2676,7 +2687,7 @@
       "stars": 8,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T19:25:21Z",
+      "updated": "2026-12-05T20:56:04Z",
       "topics": [
         "agent",
         "cli",
