@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-04T22:27:52.908272+00:00",
+  "synced_at": "2026-12-05T12:50:38.192719+00:00",
   "projects": [
     {
       "name": "2048",
@@ -755,7 +755,7 @@
       "url": "https://github.com/LIghtJUNction/coolapk-cli",
       "description": "Rust command-line client for Coolapk (酷安). Search and browse content, sign in and publish posts with structured JSON output.",
       "language": "Rust",
-      "stars": 7,
+      "stars": 8,
       "fork": false,
       "archived": false,
       "updated": "2026-12-04T10:38:16Z",
@@ -865,7 +865,7 @@
       "url": "https://github.com/LIghtJUNction/douyin",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "language": "Rust",
-      "stars": 12,
+      "stars": 14,
       "fork": false,
       "archived": false,
       "updated": "2026-12-04T02:32:07Z",
@@ -1326,7 +1326,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T10:22:32Z",
+      "updated": "2026-12-05T12:50:15Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1547,7 +1547,7 @@
       "stars": 3,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T10:21:11Z",
+      "updated": "2026-12-05T12:47:45Z",
       "topics": [
         "agent",
         "agent-skills",
@@ -1668,7 +1668,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-03T22:37:57Z",
+      "updated": "2026-12-04T22:35:01Z",
       "topics": [
         "android",
         "dns",
@@ -1734,7 +1734,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T18:30:25Z",
+      "updated": "2026-12-05T12:30:27Z",
       "topics": [
         "dns",
         "magicnet",
@@ -2009,7 +2009,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-04T14:06:29Z",
+      "updated": "2026-12-05T11:07:35Z",
       "topics": []
     },
     {
