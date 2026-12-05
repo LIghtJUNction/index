@@ -28,7 +28,7 @@ function render() {
   }
   grid.replaceChildren(...projects.map((project) => project.card));
   $('count').textContent = String(visibleCount).padStart(2, '0');
-  $('status').textContent = visibleCount ? '' : '没有匹配的项目，试试其他关键词或筛选条件。';
+  $('status').textContent = visibleCount ? '' : 'No matching projects. Try a different search or filter.';
 }
 
 ['search', 'language', 'sort', 'forks'].forEach((id) => $(id).addEventListener('input', render));

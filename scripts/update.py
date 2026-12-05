@@ -78,21 +78,21 @@ def render_card(project):
     if not re.fullmatch(r'https://github\.com/[A-Za-z0-9-]+/[A-Za-z0-9_.-]+', url):
         raise ValueError(f"Invalid public repository URL for {project['name']}")
     language = escape(project['language'])
-    description = escape(project['description'] or '这个项目还没有填写介绍。')
+    description = escape(project['description'] or 'No description provided.')
     topics = project['topics']
     search_text = escape(' '.join((project['name'], project['description'], *topics)))
     topic_badges = ''.join(f'<span class="topic">{escape(topic)}</span>' for topic in topics[:3])
     updated = escape(project['updated'])
     date = escape(project['updated'][:10])
     fork = ' data-fork hidden' if project['fork'] else ''
-    labels = ('Fork · ' if project['fork'] else '') + ('已归档 · ' if project['archived'] else '')
+    labels = ('Fork · ' if project['fork'] else '') + ('Archived · ' if project['archived'] else '')
     stars = project['stars']
     return f'''<article class="card" data-language="{language}" data-stars="{stars}" data-updated="{updated}" data-search="{search_text}"{fork}>
   <div class="card-top"><span class="language">{language}</span><span class="stars">☆ {stars:,}</span></div>
   <h3><a href="{url}">{name}</a></h3>
   <p class="description">{description}</p>
   <div class="topics">{topic_badges}</div>
-  <div class="card-bottom">{labels}推送于 <time datetime="{date}">{date}</time></div>
+  <div class="card-bottom">{labels}Last push <time datetime="{date}">{date}</time></div>
 </article>'''
 
 
@@ -106,12 +106,17 @@ def build():
     visible_count = sum(not project['fork'] for project in projects)
     languages = sorted({project['language'] for project in projects})
     stars = sum(project['stars'] for project in projects)
+    project_label = 'project' if visible_count == 1 else 'projects'
+    language_label = 'language' if len(languages) == 1 else 'languages'
+    star_label = 'star' if stars == 1 else 'stars'
+    stats = (f'{visible_count} original {project_label} / {len(languages)} {language_label}'
+             f' / {stars:,} {star_label} (including forks)')
     cards = '\n'.join(map(render_card, projects))
     options = ''.join(f'<option value="{escape(language)}">{escape(language)}</option>'
                       for language in languages)
     page = (source / 'index.html').read_text(encoding='utf-8')
     page = (page.replace('<!-- PROJECT_COUNT -->', f'{visible_count:02}')
-                .replace('<!-- PROJECT_STATS -->', f'{visible_count} 个非 Fork 项目 / {len(languages)} 种语言 / {stars:,} Stars（含 Fork）')
+                .replace('<!-- PROJECT_STATS -->', stats)
                 .replace('<!-- SYNC_DATE -->', escape(data['synced_at'][:10]))
                 .replace('<!-- LANGUAGE_OPTIONS -->', options)
                 .replace('<!-- PROJECT_CARDS -->', cards))

@@ -67,7 +67,7 @@ class UpdateTests(unittest.TestCase):
             original = repository('original')
             original.update(description='<script> & "example"', topics=['rust'])
             fork = repository('a-fork')
-            fork.update(fork=True, stargazers_count=1)
+            fork.update(fork=True, archived=True, stargazers_count=1)
             projects = update.normalize([fork, original], 'LIghtJUNction')
             snapshot = {'projects': projects, 'synced_at': '2026-01-01T00:00:00+00:00'}
             (site / 'projects.json').write_text(json.dumps(snapshot))
@@ -85,7 +85,11 @@ class UpdateTests(unittest.TestCase):
             self.assertIn('&lt;script&gt; &amp; &quot;example&quot;', page)
             self.assertNotIn('<script> &', page)
             self.assertIn('<option value="Other">Other</option>', page)
-            self.assertIn('同步于 2026-01-01', page)
+            self.assertIn('<html lang="en">', page)
+            self.assertIn('1 original project / 1 language / 3 stars (including forks)', page)
+            self.assertIn('Last synced 2026-01-01', page)
+            self.assertIn('No description provided.', page)
+            self.assertIn('Fork · Archived · Last push', page)
             self.assertNotIn('<!-- PROJECT_', page)
             self.assertEqual(json.loads((output / 'projects.json').read_text()), snapshot)
 
