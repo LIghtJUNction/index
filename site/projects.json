@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-05T22:28:08.915162+00:00",
+  "synced_at": "2026-12-06T22:28:09.372351+00:00",
   "projects": [
     {
       "name": "2048",
@@ -772,7 +772,7 @@
       "url": "https://github.com/LIghtJUNction/coolapk-skills",
       "description": "从酷安技术资料整理的通用技能：版本、机型、操作、公开资源与证据边界；不分发原始采集数据",
       "language": "Other",
-      "stars": 5,
+      "stars": 6,
       "fork": false,
       "archived": false,
       "updated": "2026-11-15T11:55:28Z",
@@ -865,7 +865,7 @@
       "url": "https://github.com/LIghtJUNction/douyin",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "language": "Rust",
-      "stars": 14,
+      "stars": 16,
       "fork": false,
       "archived": false,
       "updated": "2026-12-04T02:32:07Z",
@@ -1326,7 +1326,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-05T12:50:39Z",
+      "updated": "2026-12-05T22:28:10Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1668,7 +1668,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T22:35:01Z",
+      "updated": "2026-12-05T22:34:40Z",
       "topics": [
         "android",
         "dns",
@@ -1683,7 +1683,7 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 242,
+      "stars": 243,
       "fork": false,
       "archived": false,
       "updated": "2026-12-03T15:25:08Z",
@@ -1783,7 +1783,7 @@
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T17:12:23Z",
+      "updated": "2026-12-06T18:58:37Z",
       "topics": [
         "context-management",
         "magpie",
@@ -2005,11 +2005,11 @@
       "name": "nvdriver",
       "url": "https://github.com/LIghtJUNction/nvdriver",
       "description": "aur:nvdriver-git Adaptation is currently in progress. Please wait patiently until it is completed.",
-      "language": "Rust",
+      "language": "Other",
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-05T22:24:44Z",
+      "updated": "2026-12-06T19:28:16Z",
       "topics": []
     },
     {
@@ -2020,7 +2020,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-03T20:41:32Z",
+      "updated": "2026-12-06T13:45:19Z",
       "topics": [
         "dotfiles",
         "linux",
@@ -2129,12 +2129,12 @@
     {
       "name": "OniMods",
       "url": "https://github.com/LIghtJUNction/OniMods",
-      "description": "Oxygen Not Included mods and developer tools: OniMcp, the onim modding CLI, multiplayer tooling and experimental simulation work.",
+      "description": "Token Not Included mods and developer tools: OniMcp, the onim modding CLI, multiplayer tooling and experimental simulation work.",
       "language": "C#",
       "stars": 27,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-02T12:12:33Z",
+      "updated": "2026-12-06T01:13:37Z",
       "topics": [
         "csharp",
         "mcp",
@@ -2238,11 +2238,13 @@
       "url": "https://github.com/LIghtJUNction/p2mcp",
       "description": "Bridge AI harness API requests to an MCP client",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-05T22:10:32Z",
-      "topics": []
+      "updated": "2026-12-06T21:05:08Z",
+      "topics": [
+        "magpie-plugin"
+      ]
     },
     {
       "name": "painterly-loop-gif",
@@ -2684,10 +2686,10 @@
       "url": "https://github.com/LIghtJUNction/ssmcp",
       "description": "Self-hosted MCP gateway and CLI for mounting MCP servers under URL prefixes and forwarding authenticated requests over HTTPS.",
       "language": "Rust",
-      "stars": 8,
+      "stars": 9,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-05T20:56:04Z",
+      "updated": "2026-12-06T19:40:04Z",
       "topics": [
         "agent",
         "cli",
@@ -3416,12 +3418,12 @@
     {
       "name": "ztty",
       "url": "https://github.com/LIghtJUNction/ztty",
-      "description": "Native terminal emulator for Linux, macOS and Windows with a no_std Rust core. Linux sessions are accessible from the GUI, CLI and MCP.",
-      "language": "Python",
+      "description": "Native terminal emulator for Linux. Linux sessions are accessible from the GUI, CLI and MCP.",
+      "language": "Assembly",
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T03:31:43Z",
+      "updated": "2026-12-06T20:58:30Z",
       "topics": [
         "linux",
         "macos",
