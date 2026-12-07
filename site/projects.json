@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-06T22:28:09.372351+00:00",
+  "synced_at": "2026-12-07T22:27:45.188875+00:00",
   "projects": [
     {
       "name": "2048",
@@ -154,6 +154,28 @@
       "fork": false,
       "archived": false,
       "updated": "2026-10-18T21:52:03Z",
+      "topics": []
+    },
+    {
+      "name": "algosynth",
+      "url": "https://github.com/LIghtJUNction/algosynth",
+      "description": "Native exhaustive assembly synthesis, algorithm optimization, and automated theorem search with Lean verification",
+      "language": "Python",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-07T20:29:04Z",
+      "topics": []
+    },
+    {
+      "name": "algosynth-skills",
+      "url": "https://github.com/LIghtJUNction/algosynth-skills",
+      "description": "Agent skill for AlgoSynth program synthesis, Lean proofs, and measured optimization",
+      "language": "Python",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-07T20:29:08Z",
       "topics": []
     },
     {
@@ -692,7 +714,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-30T03:30:43Z",
+      "updated": "2026-12-07T03:30:28Z",
       "topics": []
     },
     {
@@ -817,6 +839,17 @@
       "topics": []
     },
     {
+      "name": "devrel",
+      "url": "https://github.com/LIghtJUNction/devrel",
+      "description": "Public GitHub account metadata with incremental collection and sparse JSON search; no scores or rankings.",
+      "language": "JavaScript",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-07T22:26:09Z",
+      "topics": []
+    },
+    {
       "name": "dirmap",
       "url": "https://github.com/LIghtJUNction/dirmap",
       "description": "An advanced web directory & file scanning tool that will be more powerful than DirBuster, Dirsearch, cansina, and Yu Jian.一个高级web目录、文件扫描工具，功能将会强于DirBuster、Dirsearch、cansina、御剑。",
@@ -865,7 +898,7 @@
       "url": "https://github.com/LIghtJUNction/douyin",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "language": "Rust",
-      "stars": 16,
+      "stars": 17,
       "fork": false,
       "archived": false,
       "updated": "2026-12-04T02:32:07Z",
@@ -1171,6 +1204,28 @@
       ]
     },
     {
+      "name": "gitforum",
+      "url": "https://github.com/LIghtJUNction/gitforum",
+      "description": "Lightweight Git-backed Markdown forum with a Go writer and static GitHub Pages reader",
+      "language": "Go",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-07T21:14:05Z",
+      "topics": []
+    },
+    {
+      "name": "gitstore",
+      "url": "https://github.com/LIghtJUNction/gitstore",
+      "description": "Git-backed encrypted shops, one-use vouchers, files and recoverable fulfillment",
+      "language": "Go",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-07T22:25:21Z",
+      "topics": []
+    },
+    {
       "name": "Glasmio",
       "url": "https://github.com/LIghtJUNction/Glasmio",
       "description": "A Jetpack Compose UI framework bringing a faithful 1:1 recreation of iOS 27 Liquid Glass, animations, controls, and interactions to Android.",
@@ -1326,7 +1381,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-05T22:28:10Z",
+      "updated": "2026-12-06T22:28:10Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1547,7 +1602,7 @@
       "stars": 3,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-05T16:31:13Z",
+      "updated": "2026-12-07T14:22:25Z",
       "topics": [
         "agent",
         "agent-skills",
@@ -1654,7 +1709,7 @@
       "url": "https://github.com/LIghtJUNction/Magicap",
       "description": "Android Root traffic inspector with per-device CA, WebUI, CLI and default-off MCP",
       "language": "Shell",
-      "stars": 1,
+      "stars": 2,
       "fork": false,
       "archived": false,
       "updated": "2026-11-13T10:43:00Z",
@@ -1668,7 +1723,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-05T22:34:40Z",
+      "updated": "2026-12-06T22:34:55Z",
       "topics": [
         "android",
         "dns",
@@ -1683,7 +1738,7 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 243,
+      "stars": 244,
       "fork": false,
       "archived": false,
       "updated": "2026-12-03T15:25:08Z",
@@ -1734,7 +1789,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-05T18:28:14Z",
+      "updated": "2026-12-07T18:30:35Z",
       "topics": [
         "dns",
         "magicnet",
@@ -1864,10 +1919,10 @@
       "url": "https://github.com/LIghtJUNction/mechrevo-drivers",
       "description": "Community Linux DKMS drivers for MECHREVO (机械革命) laptops, based on TUXEDO drivers. See the model-by-model support table.",
       "language": "Python",
-      "stars": 7,
+      "stars": 8,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-02T13:08:01Z",
+      "updated": "2026-12-07T09:59:08Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -1890,6 +1945,17 @@
       "topics": []
     },
     {
+      "name": "meter",
+      "url": "https://github.com/LIghtJUNction/meter",
+      "description": "Open-source account, OAuth, resource access, and traffic billing service for SSMCP",
+      "language": "Rust",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-07T19:25:50Z",
+      "topics": []
+    },
+    {
       "name": "mihomo-party-ghproxy-git",
       "url": "https://github.com/LIghtJUNction/mihomo-party-ghproxy-git",
       "description": "",
@@ -1908,7 +1974,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T10:38:21Z",
+      "updated": "2026-12-07T00:16:05Z",
       "topics": [
         "sing-box"
       ]
@@ -2009,7 +2075,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-06T19:28:16Z",
+      "updated": "2026-12-07T15:52:37Z",
       "topics": []
     },
     {
@@ -2020,7 +2086,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-06T13:45:19Z",
+      "updated": "2026-12-07T20:22:43Z",
       "topics": [
         "dotfiles",
         "linux",
@@ -2134,7 +2200,7 @@
       "stars": 27,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-06T01:13:37Z",
+      "updated": "2026-12-07T00:17:22Z",
       "topics": [
         "csharp",
         "mcp",
@@ -2241,7 +2307,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-06T21:05:08Z",
+      "updated": "2026-12-07T12:30:10Z",
       "topics": [
         "magpie-plugin"
       ]
@@ -2597,7 +2663,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-04T02:30:57Z",
+      "updated": "2026-12-07T15:53:06Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2686,10 +2752,10 @@
       "url": "https://github.com/LIghtJUNction/ssmcp",
       "description": "Self-hosted MCP gateway and CLI for mounting MCP servers under URL prefixes and forwarding authenticated requests over HTTPS.",
       "language": "Rust",
-      "stars": 9,
+      "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-06T19:40:04Z",
+      "updated": "2026-12-07T19:26:47Z",
       "topics": [
         "agent",
         "cli",
@@ -3423,7 +3489,7 @@
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-06T20:58:30Z",
+      "updated": "2026-12-07T14:20:31Z",
       "topics": [
         "linux",
         "macos",
