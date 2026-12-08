@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-07T22:27:45.188875+00:00",
+  "synced_at": "2026-12-08T22:28:13.991214+00:00",
   "projects": [
     {
       "name": "2048",
@@ -164,7 +164,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T20:29:04Z",
+      "updated": "2026-12-07T22:57:20Z",
       "topics": []
     },
     {
@@ -175,7 +175,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T20:29:08Z",
+      "updated": "2026-12-07T22:57:22Z",
       "topics": []
     },
     {
@@ -183,7 +183,7 @@
       "url": "https://github.com/LIghtJUNction/AliLoginCompat",
       "description": "Experimental LSPosed / Vector WUA compatibility module for selected Taobao and Idlefish security libraries",
       "language": "Java",
-      "stars": 1,
+      "stars": 2,
       "fork": false,
       "archived": false,
       "updated": "2026-11-19T21:15:32Z",
@@ -846,7 +846,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T22:26:09Z",
+      "updated": "2026-12-08T22:23:50Z",
       "topics": []
     },
     {
@@ -898,7 +898,7 @@
       "url": "https://github.com/LIghtJUNction/douyin",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "language": "Rust",
-      "stars": 17,
+      "stars": 19,
       "fork": false,
       "archived": false,
       "updated": "2026-12-04T02:32:07Z",
@@ -1381,7 +1381,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-06T22:28:10Z",
+      "updated": "2026-12-07T22:27:46Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1709,7 +1709,7 @@
       "url": "https://github.com/LIghtJUNction/Magicap",
       "description": "Android Root traffic inspector with per-device CA, WebUI, CLI and default-off MCP",
       "language": "Shell",
-      "stars": 2,
+      "stars": 3,
       "fork": false,
       "archived": false,
       "updated": "2026-11-13T10:43:00Z",
@@ -1723,7 +1723,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-06T22:34:55Z",
+      "updated": "2026-12-07T22:35:22Z",
       "topics": [
         "android",
         "dns",
@@ -1738,10 +1738,10 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 244,
+      "stars": 245,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-03T15:25:08Z",
+      "updated": "2026-12-08T19:28:04Z",
       "topics": [
         "android",
         "android-root",
@@ -1789,7 +1789,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T18:30:35Z",
+      "updated": "2026-12-08T18:30:02Z",
       "topics": [
         "dns",
         "magicnet",
@@ -1922,7 +1922,7 @@
       "stars": 8,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T09:59:08Z",
+      "updated": "2026-12-08T10:41:15Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -1952,7 +1952,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T19:25:50Z",
+      "updated": "2026-12-08T10:08:48Z",
       "topics": []
     },
     {
@@ -2046,6 +2046,22 @@
       "topics": []
     },
     {
+      "name": "motion-skills",
+      "url": "https://github.com/LIghtJUNction/motion-skills",
+      "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
+      "language": "JavaScript",
+      "stars": 5,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-08T22:25:23Z",
+      "topics": [
+        "agent-skills",
+        "canvas",
+        "generative-art",
+        "motion-design"
+      ]
+    },
+    {
       "name": "mu_aloha_platforms",
       "url": "https://github.com/LIghtJUNction/mu_aloha_platforms",
       "description": "Port of mu_andromeda_platforms for other qualcomm based devices.",
@@ -2075,7 +2091,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-07T15:52:37Z",
+      "updated": "2026-12-08T22:27:58Z",
       "topics": []
     },
     {
@@ -2086,7 +2102,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T20:22:43Z",
+      "updated": "2026-12-07T23:54:13Z",
       "topics": [
         "dotfiles",
         "linux",
@@ -2307,7 +2323,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T12:30:10Z",
+      "updated": "2026-12-08T20:49:03Z",
       "topics": [
         "magpie-plugin"
       ]
@@ -2663,7 +2679,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T15:53:06Z",
+      "updated": "2026-12-08T02:29:19Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2752,10 +2768,10 @@
       "url": "https://github.com/LIghtJUNction/ssmcp",
       "description": "Self-hosted MCP gateway and CLI for mounting MCP servers under URL prefixes and forwarding authenticated requests over HTTPS.",
       "language": "Rust",
-      "stars": 12,
+      "stars": 14,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T19:26:47Z",
+      "updated": "2026-12-08T19:39:07Z",
       "topics": [
         "agent",
         "cli",
@@ -3489,7 +3505,7 @@
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T14:20:31Z",
+      "updated": "2026-12-08T00:34:39Z",
       "topics": [
         "linux",
         "macos",
