@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-08T22:28:13.991214+00:00",
+  "synced_at": "2026-12-09T22:28:28.213864+00:00",
   "projects": [
     {
       "name": "2048",
@@ -846,7 +846,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T22:23:50Z",
+      "updated": "2026-12-09T22:25:13Z",
       "topics": []
     },
     {
@@ -1381,7 +1381,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T22:27:46Z",
+      "updated": "2026-12-08T22:28:14Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1723,7 +1723,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T22:35:22Z",
+      "updated": "2026-12-08T22:35:15Z",
       "topics": [
         "android",
         "dns",
@@ -1738,10 +1738,10 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 245,
+      "stars": 246,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T19:28:04Z",
+      "updated": "2026-12-09T16:16:13Z",
       "topics": [
         "android",
         "android-root",
@@ -1763,7 +1763,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-03T09:26:40Z",
+      "updated": "2026-12-09T14:54:04Z",
       "topics": []
     },
     {
@@ -1789,7 +1789,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T18:30:02Z",
+      "updated": "2026-12-09T18:30:53Z",
       "topics": [
         "dns",
         "magicnet",
@@ -1919,10 +1919,10 @@
       "url": "https://github.com/LIghtJUNction/mechrevo-drivers",
       "description": "Community Linux DKMS drivers for MECHREVO (机械革命) laptops, based on TUXEDO drivers. See the model-by-model support table.",
       "language": "Python",
-      "stars": 8,
+      "stars": 9,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T10:41:15Z",
+      "updated": "2026-12-09T21:43:28Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -1952,7 +1952,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T10:08:48Z",
+      "updated": "2026-12-08T23:33:15Z",
       "topics": []
     },
     {
@@ -2050,10 +2050,10 @@
       "url": "https://github.com/LIghtJUNction/motion-skills",
       "description": "Reusable motion design skills, editable templates, and a deterministic film studio.",
       "language": "JavaScript",
-      "stars": 5,
+      "stars": 6,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T22:25:23Z",
+      "updated": "2026-12-09T15:31:18Z",
       "topics": [
         "agent-skills",
         "canvas",
@@ -2091,7 +2091,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-08T22:27:58Z",
+      "updated": "2026-12-09T22:09:57Z",
       "topics": []
     },
     {
@@ -2320,7 +2320,7 @@
       "url": "https://github.com/LIghtJUNction/p2mcp",
       "description": "Bridge AI harness API requests to an MCP client",
       "language": "Python",
-      "stars": 2,
+      "stars": 3,
       "fork": false,
       "archived": false,
       "updated": "2026-12-08T20:49:03Z",
@@ -2679,7 +2679,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T02:29:19Z",
+      "updated": "2026-12-09T02:29:29Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2771,7 +2771,7 @@
       "stars": 14,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T19:39:07Z",
+      "updated": "2026-12-09T14:45:17Z",
       "topics": [
         "agent",
         "cli",
@@ -3505,7 +3505,7 @@
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T00:34:39Z",
+      "updated": "2026-12-09T04:55:48Z",
       "topics": [
         "linux",
         "macos",
@@ -3585,6 +3585,17 @@
       "fork": false,
       "archived": false,
       "updated": "2026-11-12T15:46:42Z",
+      "topics": []
+    },
+    {
+      "name": "ZZUPocket",
+      "url": "https://github.com/LIghtJUNction/ZZUPocket",
+      "description": "",
+      "language": "Kotlin",
+      "stars": 0,
+      "fork": true,
+      "archived": false,
+      "updated": "2026-12-09T15:57:27Z",
       "topics": []
     }
   ]
