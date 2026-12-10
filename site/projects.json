@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-09T22:28:28.213864+00:00",
+  "synced_at": "2026-12-10T22:30:43.219931+00:00",
   "projects": [
     {
       "name": "2048",
@@ -846,7 +846,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-09T22:25:13Z",
+      "updated": "2026-12-10T22:26:20Z",
       "topics": []
     },
     {
@@ -898,7 +898,7 @@
       "url": "https://github.com/LIghtJUNction/douyin",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "language": "Rust",
-      "stars": 19,
+      "stars": 20,
       "fork": false,
       "archived": false,
       "updated": "2026-12-04T02:32:07Z",
@@ -1211,7 +1211,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T21:14:05Z",
+      "updated": "2026-12-10T21:23:47Z",
       "topics": []
     },
     {
@@ -1381,7 +1381,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T22:28:14Z",
+      "updated": "2026-12-09T22:28:29Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1723,7 +1723,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T22:35:15Z",
+      "updated": "2026-12-09T22:36:11Z",
       "topics": [
         "android",
         "dns",
@@ -1741,7 +1741,7 @@
       "stars": 246,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-09T16:16:13Z",
+      "updated": "2026-12-10T20:59:42Z",
       "topics": [
         "android",
         "android-root",
@@ -1763,7 +1763,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-09T14:54:04Z",
+      "updated": "2026-12-10T20:03:04Z",
       "topics": []
     },
     {
@@ -1789,7 +1789,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-09T18:30:53Z",
+      "updated": "2026-12-10T18:34:31Z",
       "topics": [
         "dns",
         "magicnet",
@@ -1922,7 +1922,7 @@
       "stars": 9,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-09T21:43:28Z",
+      "updated": "2026-12-10T16:38:56Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -1952,7 +1952,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-08T23:33:15Z",
+      "updated": "2026-12-10T21:27:46Z",
       "topics": []
     },
     {
@@ -1974,7 +1974,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T00:16:05Z",
+      "updated": "2026-12-10T20:06:15Z",
       "topics": [
         "sing-box"
       ]
@@ -2053,7 +2053,7 @@
       "stars": 6,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-09T15:31:18Z",
+      "updated": "2026-12-10T19:20:01Z",
       "topics": [
         "agent-skills",
         "canvas",
@@ -2091,7 +2091,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-09T22:09:57Z",
+      "updated": "2026-12-10T21:11:24Z",
       "topics": []
     },
     {
@@ -2101,7 +2101,7 @@
       "language": "Python",
       "stars": 1,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "updated": "2026-12-07T23:54:13Z",
       "topics": [
         "dotfiles",
@@ -2679,7 +2679,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-09T02:29:29Z",
+      "updated": "2026-12-10T02:35:39Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2771,7 +2771,7 @@
       "stars": 14,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-09T14:45:17Z",
+      "updated": "2026-12-10T21:55:43Z",
       "topics": [
         "agent",
         "cli",
@@ -2792,6 +2792,28 @@
       "fork": false,
       "archived": false,
       "updated": "2026-11-25T06:07:34Z",
+      "topics": []
+    },
+    {
+      "name": "ssmcp-win",
+      "url": "https://github.com/LIghtJUNction/ssmcp-win",
+      "description": "Windows desktop client for SSMCP with a bundled CLI",
+      "language": "C#",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-10T11:48:08Z",
+      "topics": []
+    },
+    {
+      "name": "ssmcp-worker",
+      "url": "https://github.com/LIghtJUNction/ssmcp-worker",
+      "description": "Self-host a private SSMCP receiver on Cloudflare Workers",
+      "language": "JavaScript",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-10T22:09:15Z",
       "topics": []
     },
     {
@@ -3069,7 +3091,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T07:57:16Z",
+      "updated": "2026-12-10T22:06:58Z",
       "topics": []
     },
     {
@@ -3505,7 +3527,7 @@
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-09T04:55:48Z",
+      "updated": "2026-12-10T10:22:30Z",
       "topics": [
         "linux",
         "macos",
