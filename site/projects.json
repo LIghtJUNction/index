@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-12T23:13:25.886085+00:00",
+  "synced_at": "2026-12-13T19:06:45.691715+00:00",
   "projects": [
     {
       "name": "2048",
@@ -32,7 +32,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-13T06:05:40Z",
+      "updated": "2026-12-13T19:00:59Z",
       "topics": []
     },
     {
@@ -87,7 +87,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:10:39Z",
+      "updated": "2026-12-13T18:58:09Z",
       "topics": []
     },
     {
@@ -98,7 +98,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:12:35Z",
+      "updated": "2026-12-13T18:57:40Z",
       "topics": []
     },
     {
@@ -109,7 +109,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:12:20Z",
+      "updated": "2026-12-13T18:57:44Z",
       "topics": []
     },
     {
@@ -131,7 +131,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-02T10:59:20Z",
+      "updated": "2026-12-13T19:05:29Z",
       "topics": []
     },
     {
@@ -142,7 +142,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:49:07Z",
+      "updated": "2026-12-13T18:58:42Z",
       "topics": []
     },
     {
@@ -153,7 +153,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-10-18T21:52:03Z",
+      "updated": "2026-12-13T19:01:16Z",
       "topics": []
     },
     {
@@ -221,7 +221,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-10T13:28:46Z",
+      "updated": "2026-12-12T23:38:57Z",
       "topics": []
     },
     {
@@ -254,7 +254,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:49:49Z",
+      "updated": "2026-12-13T18:32:15Z",
       "topics": []
     },
     {
@@ -309,7 +309,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:48:09Z",
+      "updated": "2026-12-13T18:58:01Z",
       "topics": []
     },
     {
@@ -320,7 +320,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:10:10Z",
+      "updated": "2026-12-13T19:00:13Z",
       "topics": []
     },
     {
@@ -364,7 +364,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-15T10:19:29Z",
+      "updated": "2026-12-12T23:34:29Z",
       "topics": []
     },
     {
@@ -408,7 +408,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-10-02T19:06:32Z",
+      "updated": "2026-12-13T19:00:10Z",
       "topics": []
     },
     {
@@ -430,7 +430,7 @@
       "stars": 59,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:41:06Z",
+      "updated": "2026-12-13T18:57:17Z",
       "topics": [
         "android",
         "android-root",
@@ -450,7 +450,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-10-29T19:37:14Z",
+      "updated": "2026-12-13T19:03:09Z",
       "topics": [
         "recipkg"
       ]
@@ -474,7 +474,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-13T06:03:09Z",
+      "updated": "2026-12-13T18:56:40Z",
       "topics": [
         "license",
         "licenses"
@@ -488,7 +488,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:10:24Z",
+      "updated": "2026-12-13T18:58:34Z",
       "topics": []
     },
     {
@@ -565,7 +565,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-10-14T18:38:49Z",
+      "updated": "2026-12-13T19:00:55Z",
       "topics": [
         "agent-skill",
         "awesome-list",
@@ -602,7 +602,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:55:36Z",
+      "updated": "2026-12-13T06:36:44Z",
       "topics": [
         "bilibili",
         "cli",
@@ -642,7 +642,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:47:54Z",
+      "updated": "2026-12-13T18:59:05Z",
       "topics": []
     },
     {
@@ -681,7 +681,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T18:12:12Z",
+      "updated": "2026-12-12T23:13:45Z",
       "topics": []
     },
     {
@@ -736,7 +736,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:53:40Z",
+      "updated": "2026-12-13T18:59:13Z",
       "topics": []
     },
     {
@@ -769,7 +769,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:03:22Z",
+      "updated": "2026-12-13T18:58:53Z",
       "topics": []
     },
     {
@@ -846,7 +846,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:48:38Z",
+      "updated": "2026-12-13T19:00:52Z",
       "topics": []
     },
     {
@@ -868,7 +868,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:13:17Z",
+      "updated": "2026-12-13T18:29:07Z",
       "topics": []
     },
     {
@@ -923,7 +923,7 @@
       "stars": 21,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:41:35Z",
+      "updated": "2026-12-13T18:57:53Z",
       "topics": [
         "cli",
         "data-export",
@@ -953,7 +953,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:08:42Z",
+      "updated": "2026-12-13T19:02:06Z",
       "topics": []
     },
     {
@@ -964,7 +964,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:51:14Z",
+      "updated": "2026-12-13T19:06:13Z",
       "topics": [
         "deepseek-harness",
         "dsh-plugin"
@@ -978,7 +978,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:51:09Z",
+      "updated": "2026-12-13T19:05:59Z",
       "topics": [
         "deepseek-harness",
         "dsh-plugin"
@@ -992,7 +992,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T13:27:32Z",
+      "updated": "2026-12-13T19:02:10Z",
       "topics": []
     },
     {
@@ -1003,7 +1003,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:51:34Z",
+      "updated": "2026-12-13T19:06:10Z",
       "topics": [
         "deepseek-harness",
         "dsh-plugin"
@@ -1017,7 +1017,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:51:06Z",
+      "updated": "2026-12-13T19:05:48Z",
       "topics": [
         "deepseek-harness",
         "dsh-plugin"
@@ -1031,7 +1031,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:51:47Z",
+      "updated": "2026-12-13T19:05:51Z",
       "topics": [
         "deepseek-harness",
         "dsh-plugin"
@@ -1045,7 +1045,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:06:31Z",
+      "updated": "2026-12-13T19:05:36Z",
       "topics": []
     },
     {
@@ -1056,7 +1056,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:51:31Z",
+      "updated": "2026-12-13T19:06:06Z",
       "topics": [
         "deepseek-harness",
         "dsh-plugin"
@@ -1070,7 +1070,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:51:03Z",
+      "updated": "2026-12-13T19:06:02Z",
       "topics": [
         "deepseek-harness",
         "dsh-plugin"
@@ -1084,7 +1084,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:52:05Z",
+      "updated": "2026-12-13T19:05:55Z",
       "topics": [
         "deepseek-harness",
         "dsh-plugin"
@@ -1098,7 +1098,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:51:37Z",
+      "updated": "2026-12-13T19:05:40Z",
       "topics": [
         "deepseek-harness",
         "dsh-plugin"
@@ -1112,7 +1112,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:51:40Z",
+      "updated": "2026-12-13T19:05:44Z",
       "topics": [
         "deepseek-harness",
         "dsh-plugin"
@@ -1126,7 +1126,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:03:37Z",
+      "updated": "2026-12-13T18:58:13Z",
       "topics": []
     },
     {
@@ -1214,7 +1214,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:46:43Z",
+      "updated": "2026-12-13T19:05:25Z",
       "topics": [
         "cli",
         "code-search",
@@ -1233,7 +1233,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:40:16Z",
+      "updated": "2026-12-13T18:56:34Z",
       "topics": [
         "agent-skills",
         "gh-extension",
@@ -1261,7 +1261,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-07T22:25:21Z",
+      "updated": "2026-12-12T23:16:07Z",
       "topics": []
     },
     {
@@ -1283,21 +1283,10 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:55:21Z",
+      "updated": "2026-12-13T18:59:24Z",
       "topics": [
         "webmcp"
       ]
-    },
-    {
-      "name": "gogogo",
-      "url": "https://github.com/LIghtJUNction/gogogo",
-      "description": "Rmm project ",
-      "language": "Shell",
-      "stars": 1,
-      "fork": false,
-      "archived": false,
-      "updated": "2026-12-12T23:12:49Z",
-      "topics": []
     },
     {
       "name": "gpu-unlock-ada",
@@ -1340,7 +1329,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-07T18:03:49Z",
+      "updated": "2026-12-13T19:06:34Z",
       "topics": []
     },
     {
@@ -1398,7 +1387,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:10:54Z",
+      "updated": "2026-12-13T18:58:16Z",
       "topics": []
     },
     {
@@ -1409,7 +1398,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:05:04Z",
+      "updated": "2026-12-13T19:00:38Z",
       "topics": []
     },
     {
@@ -1420,7 +1409,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:13:03Z",
+      "updated": "2026-12-13T19:06:21Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1523,7 +1512,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:02:52Z",
+      "updated": "2026-12-13T18:58:45Z",
       "topics": []
     },
     {
@@ -1534,7 +1523,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T13:11:01Z",
+      "updated": "2026-12-13T18:58:49Z",
       "topics": []
     },
     {
@@ -1567,7 +1556,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:56:08Z",
+      "updated": "2026-12-13T18:58:05Z",
       "topics": [
         "agent",
         "ai-agents",
@@ -1586,7 +1575,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-07-30T05:12:34Z",
+      "updated": "2026-12-13T18:58:38Z",
       "topics": []
     },
     {
@@ -1597,7 +1586,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:02:09Z",
+      "updated": "2026-12-13T18:58:23Z",
       "topics": []
     },
     {
@@ -1608,7 +1597,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:06:17Z",
+      "updated": "2026-12-13T18:58:27Z",
       "topics": []
     },
     {
@@ -1619,7 +1608,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-02T14:18:41Z",
+      "updated": "2026-12-13T18:58:31Z",
       "topics": []
     },
     {
@@ -1630,7 +1619,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T03:31:44Z",
+      "updated": "2026-12-13T18:58:20Z",
       "topics": []
     },
     {
@@ -1663,7 +1652,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:53:11Z",
+      "updated": "2026-12-13T19:01:31Z",
       "topics": []
     },
     {
@@ -1685,7 +1674,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:09:41Z",
+      "updated": "2026-12-13T19:01:04Z",
       "topics": []
     },
     {
@@ -1777,7 +1766,7 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 248,
+      "stars": 249,
       "fork": false,
       "archived": false,
       "updated": "2026-12-12T22:40:30Z",
@@ -1802,7 +1791,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:45:41Z",
+      "updated": "2026-12-13T19:04:10Z",
       "topics": []
     },
     {
@@ -1828,7 +1817,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:50:03Z",
+      "updated": "2026-12-13T18:59:35Z",
       "topics": [
         "dns",
         "magicnet",
@@ -1844,7 +1833,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-11T10:40:37Z",
+      "updated": "2026-12-13T18:57:33Z",
       "topics": []
     },
     {
@@ -1877,7 +1866,7 @@
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:43:58Z",
+      "updated": "2026-12-13T19:01:59Z",
       "topics": [
         "context-management",
         "magpie",
@@ -1893,21 +1882,10 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:07:44Z",
+      "updated": "2026-12-13T19:02:14Z",
       "topics": [
         "recipkg"
       ]
-    },
-    {
-      "name": "magpie-rs-source",
-      "url": "https://github.com/LIghtJUNction/magpie-rs-source",
-      "description": "Rust implementation of Magpie with a CLI, local gateway prototype, GPUI desktop shell, and reproducible benchmarks.",
-      "language": "Rust",
-      "stars": 0,
-      "fork": false,
-      "archived": false,
-      "updated": "2026-11-20T13:42:29Z",
-      "topics": []
     },
     {
       "name": "markref",
@@ -1917,7 +1895,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:02:24Z",
+      "updated": "2026-12-13T19:01:08Z",
       "topics": []
     },
     {
@@ -1939,7 +1917,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:03:52Z",
+      "updated": "2026-12-13T18:59:09Z",
       "topics": []
     },
     {
@@ -1961,7 +1939,7 @@
       "stars": 9,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:42:47Z",
+      "updated": "2026-12-13T19:00:48Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -1991,7 +1969,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-11T02:03:54Z",
+      "updated": "2026-12-12T23:14:56Z",
       "topics": []
     },
     {
@@ -2002,7 +1980,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-19T10:25:06Z",
+      "updated": "2026-12-12T23:33:45Z",
       "topics": []
     },
     {
@@ -2013,7 +1991,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:42:19Z",
+      "updated": "2026-12-13T18:57:37Z",
       "topics": [
         "sing-box"
       ]
@@ -2092,7 +2070,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:40:26Z",
+      "updated": "2026-12-13T19:06:29Z",
       "topics": [
         "agent-skills",
         "canvas",
@@ -2130,7 +2108,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-12T03:39:47Z",
+      "updated": "2026-12-13T16:30:46Z",
       "topics": []
     },
     {
@@ -2211,10 +2189,10 @@
       "url": "https://github.com/LIghtJUNction/oni-skills",
       "description": "《缺氧》（Oxygen Not Included）高阶游戏机制、工程模块与阶段决策知识库（可选子项目，社区共建）",
       "language": "Other",
-      "stars": 0,
+      "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-10-19T03:24:14Z",
+      "updated": "2026-12-13T19:01:27Z",
       "topics": []
     },
     {
@@ -2236,7 +2214,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:45:57Z",
+      "updated": "2026-12-13T19:01:19Z",
       "topics": [
         "csharp",
         "game-testing",
@@ -2252,10 +2230,10 @@
       "url": "https://github.com/LIghtJUNction/OniMods",
       "description": "Token Not Included mods and developer tools: OniMcp, the onim modding CLI, multiplayer tooling and experimental simulation work.",
       "language": "C#",
-      "stars": 28,
+      "stars": 29,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:41:20Z",
+      "updated": "2026-12-13T18:57:48Z",
       "topics": [
         "csharp",
         "mcp",
@@ -2375,7 +2353,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-10-02T23:39:06Z",
+      "updated": "2026-12-13T19:00:20Z",
       "topics": []
     },
     {
@@ -2408,7 +2386,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:09:26Z",
+      "updated": "2026-12-13T19:00:30Z",
       "topics": []
     },
     {
@@ -2419,7 +2397,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-03-25T12:14:58Z",
+      "updated": "2026-12-13T18:57:04Z",
       "topics": []
     },
     {
@@ -2452,7 +2430,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T13:41:58Z",
+      "updated": "2026-12-13T19:05:21Z",
       "topics": []
     },
     {
@@ -2573,7 +2551,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-17T14:34:13Z",
+      "updated": "2026-12-13T19:05:32Z",
       "topics": []
     },
     {
@@ -2628,7 +2606,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:08:27Z",
+      "updated": "2026-12-13T19:02:02Z",
       "topics": [
         "recipkg"
       ]
@@ -2641,7 +2619,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-02T13:40:26Z",
+      "updated": "2026-12-13T19:04:16Z",
       "topics": []
     },
     {
@@ -2685,7 +2663,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:48:52Z",
+      "updated": "2026-12-13T19:01:12Z",
       "topics": []
     },
     {
@@ -2729,7 +2707,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:52:13Z",
+      "updated": "2026-12-13T19:06:17Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2777,7 +2755,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:56:51Z",
+      "updated": "2026-12-13T19:01:24Z",
       "topics": []
     },
     {
@@ -2799,7 +2777,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-12T15:55:47Z",
+      "updated": "2026-12-13T19:01:35Z",
       "topics": []
     },
     {
@@ -2821,7 +2799,7 @@
       "stars": 17,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:40:22Z",
+      "updated": "2026-12-13T17:06:42Z",
       "topics": [
         "agent",
         "android",
@@ -2844,7 +2822,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-25T06:07:34Z",
+      "updated": "2026-12-12T23:28:55Z",
       "topics": []
     },
     {
@@ -2932,7 +2910,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-07-19T11:45:34Z",
+      "updated": "2026-12-13T18:57:57Z",
       "topics": []
     },
     {
@@ -2965,7 +2943,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:08:13Z",
+      "updated": "2026-12-13T19:01:47Z",
       "topics": []
     },
     {
@@ -2976,7 +2954,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:06:02Z",
+      "updated": "2026-12-13T18:59:21Z",
       "topics": [
         "minecraft",
         "shader"
@@ -3001,7 +2979,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:01:54Z",
+      "updated": "2026-12-13T18:59:01Z",
       "topics": []
     },
     {
@@ -3012,7 +2990,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T13:51:30Z",
+      "updated": "2026-12-13T18:58:57Z",
       "topics": []
     },
     {
@@ -3089,7 +3067,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T17:00:34Z",
+      "updated": "2026-12-13T02:47:57Z",
       "topics": []
     },
     {
@@ -3100,7 +3078,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T17:35:53Z",
+      "updated": "2026-12-12T23:29:10Z",
       "topics": []
     },
     {
@@ -3144,7 +3122,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-10T22:06:58Z",
+      "updated": "2026-12-12T23:15:10Z",
       "topics": []
     },
     {
@@ -3166,7 +3144,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-26T21:47:52Z",
+      "updated": "2026-12-12T23:28:12Z",
       "topics": []
     },
     {
@@ -3177,7 +3155,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-01T17:32:27Z",
+      "updated": "2026-12-12T23:25:45Z",
       "topics": []
     },
     {
@@ -3188,7 +3166,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T15:27:43Z",
+      "updated": "2026-12-12T23:26:14Z",
       "topics": []
     },
     {
@@ -3231,7 +3209,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T00:24:51Z",
+      "updated": "2026-12-12T23:33:30Z",
       "topics": []
     },
     {
@@ -3253,7 +3231,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T17:00:44Z",
+      "updated": "2026-12-12T23:30:08Z",
       "topics": []
     },
     {
@@ -3311,7 +3289,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T18:27:15Z",
+      "updated": "2026-12-12T23:31:05Z",
       "topics": []
     },
     {
@@ -3322,7 +3300,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T10:25:48Z",
+      "updated": "2026-12-12T23:32:33Z",
       "topics": []
     },
     {
@@ -3333,7 +3311,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:52:27Z",
+      "updated": "2026-12-13T11:51:50Z",
       "topics": []
     },
     {
@@ -3344,18 +3322,18 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:00:42Z",
+      "updated": "2026-12-13T19:06:37Z",
       "topics": []
     },
     {
       "name": "ZhiLianEXue-CheatProgress",
       "url": "https://github.com/LIghtJUNction/ZhiLianEXue-CheatProgress",
       "description": "python程序之速刷【智联E学】-大学生职业规划短视频观看任务",
-      "language": "Other",
+      "language": "HTML",
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2024-10-27T12:19:25Z",
+      "updated": "2026-12-12T23:55:43Z",
       "topics": []
     },
     {
@@ -3366,7 +3344,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-21T20:09:32Z",
+      "updated": "2026-12-12T23:30:37Z",
       "topics": []
     },
     {
@@ -3377,7 +3355,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-02T12:32:54Z",
+      "updated": "2026-12-12T23:24:47Z",
       "topics": []
     },
     {
@@ -3388,7 +3366,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T17:00:49Z",
+      "updated": "2026-12-12T23:29:54Z",
       "topics": []
     },
     {
@@ -3417,7 +3395,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-11T16:00:12Z",
+      "updated": "2026-12-12T23:14:27Z",
       "topics": []
     },
     {
@@ -3428,7 +3406,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-02T11:43:55Z",
+      "updated": "2026-12-12T23:25:16Z",
       "topics": [
         "cgroups",
         "linux",
@@ -3448,7 +3426,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T17:00:54Z",
+      "updated": "2026-12-12T23:29:39Z",
       "topics": []
     },
     {
@@ -3470,7 +3448,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T07:46:27Z",
+      "updated": "2026-12-12T23:32:47Z",
       "topics": []
     },
     {
@@ -3503,7 +3481,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:07:29Z",
+      "updated": "2026-12-13T19:06:41Z",
       "topics": []
     },
     {
@@ -3514,7 +3492,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-20T07:31:06Z",
+      "updated": "2026-12-12T23:33:16Z",
       "topics": []
     },
     {
@@ -3536,7 +3514,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-23T17:00:59Z",
+      "updated": "2026-12-12T23:29:24Z",
       "topics": []
     },
     {
@@ -3547,7 +3525,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-11-28T15:27:59Z",
+      "updated": "2026-12-13T04:46:28Z",
       "topics": []
     },
     {
@@ -3569,7 +3547,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:54:38Z",
+      "updated": "2026-12-12T23:13:59Z",
       "topics": []
     },
     {
