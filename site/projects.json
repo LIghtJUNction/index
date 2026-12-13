@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-13T19:06:45.691715+00:00",
+  "synced_at": "2026-12-13T22:29:49.516012+00:00",
   "projects": [
     {
       "name": "2048",
@@ -164,7 +164,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:53:25Z",
+      "updated": "2026-12-13T19:13:24Z",
       "topics": []
     },
     {
@@ -175,7 +175,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:53:11Z",
+      "updated": "2026-12-13T19:13:28Z",
       "topics": []
     },
     {
@@ -186,7 +186,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:48:23Z",
+      "updated": "2026-12-13T19:08:03Z",
       "topics": [
         "android",
         "arm64",
@@ -210,7 +210,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:58:02Z",
+      "updated": "2026-12-13T19:10:45Z",
       "topics": []
     },
     {
@@ -221,7 +221,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:38:57Z",
+      "updated": "2026-12-13T19:07:22Z",
       "topics": []
     },
     {
@@ -254,7 +254,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T18:32:15Z",
+      "updated": "2026-12-13T21:15:58Z",
       "topics": []
     },
     {
@@ -364,7 +364,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:34:29Z",
+      "updated": "2026-12-13T19:08:11Z",
       "topics": []
     },
     {
@@ -397,7 +397,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:05:33Z",
+      "updated": "2026-12-13T19:08:00Z",
       "topics": []
     },
     {
@@ -495,11 +495,11 @@
       "name": "avio",
       "url": "https://github.com/LIghtJUNction/avio",
       "description": "A safe, high-level Rust wrapper around FFmpeg for building video editors — decode, encode, filter, compose, and stream.",
-      "language": "Other",
+      "language": "Rust",
       "stars": 0,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-12T03:18:56Z",
+      "updated": "2026-12-13T20:37:41Z",
       "topics": []
     },
     {
@@ -602,7 +602,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T06:36:44Z",
+      "updated": "2026-12-13T19:10:02Z",
       "topics": [
         "bilibili",
         "cli",
@@ -664,7 +664,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:57:47Z",
+      "updated": "2026-12-13T19:10:50Z",
       "topics": [
         "agent-skill",
         "automation",
@@ -681,7 +681,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:13:45Z",
+      "updated": "2026-12-13T19:13:49Z",
       "topics": []
     },
     {
@@ -802,7 +802,7 @@
       "stars": 8,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:43:14Z",
+      "updated": "2026-12-13T19:07:56Z",
       "topics": [
         "cli",
         "command-line",
@@ -819,7 +819,7 @@
       "stars": 6,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:43:28Z",
+      "updated": "2026-12-13T19:08:07Z",
       "topics": []
     },
     {
@@ -857,7 +857,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:04:36Z",
+      "updated": "2026-12-13T19:08:19Z",
       "topics": []
     },
     {
@@ -868,7 +868,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T18:29:07Z",
+      "updated": "2026-12-13T22:25:26Z",
       "topics": []
     },
     {
@@ -942,7 +942,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:59:45Z",
+      "updated": "2026-12-13T19:10:21Z",
       "topics": []
     },
     {
@@ -1250,7 +1250,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:52:42Z",
+      "updated": "2026-12-13T21:58:35Z",
       "topics": []
     },
     {
@@ -1261,7 +1261,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:16:07Z",
+      "updated": "2026-12-13T19:13:31Z",
       "topics": []
     },
     {
@@ -1283,7 +1283,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T18:59:24Z",
+      "updated": "2026-12-13T20:39:07Z",
       "topics": [
         "webmcp"
       ]
@@ -1362,7 +1362,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:12:06Z",
+      "updated": "2026-12-13T19:13:59Z",
       "topics": []
     },
     {
@@ -1409,7 +1409,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T19:06:21Z",
+      "updated": "2026-12-13T19:06:46Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1556,7 +1556,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T18:58:05Z",
+      "updated": "2026-12-13T20:39:13Z",
       "topics": [
         "agent",
         "ai-agents",
@@ -1619,7 +1619,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T18:58:20Z",
+      "updated": "2026-12-13T20:39:19Z",
       "topics": []
     },
     {
@@ -1740,7 +1740,7 @@
       "stars": 3,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:45:27Z",
+      "updated": "2026-12-13T19:07:53Z",
       "topics": []
     },
     {
@@ -1769,7 +1769,7 @@
       "stars": 249,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:40:30Z",
+      "updated": "2026-12-13T19:14:03Z",
       "topics": [
         "android",
         "android-root",
@@ -1791,7 +1791,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T19:04:10Z",
+      "updated": "2026-12-13T21:08:12Z",
       "topics": []
     },
     {
@@ -1939,7 +1939,7 @@
       "stars": 9,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T19:00:48Z",
+      "updated": "2026-12-13T22:08:59Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -1969,7 +1969,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:14:56Z",
+      "updated": "2026-12-13T19:13:17Z",
       "topics": []
     },
     {
@@ -1980,7 +1980,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:33:45Z",
+      "updated": "2026-12-13T19:08:30Z",
       "topics": []
     },
     {
@@ -2070,7 +2070,7 @@
       "stars": 11,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T19:06:29Z",
+      "updated": "2026-12-13T21:51:52Z",
       "topics": [
         "agent-skills",
         "canvas",
@@ -2170,7 +2170,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:59:59Z",
+      "updated": "2026-12-13T19:09:58Z",
       "topics": []
     },
     {
@@ -2214,7 +2214,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T19:01:19Z",
+      "updated": "2026-12-13T20:39:08Z",
       "topics": [
         "csharp",
         "game-testing",
@@ -2340,7 +2340,7 @@
       "stars": 3,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:44:27Z",
+      "updated": "2026-12-13T19:12:54Z",
       "topics": [
         "magpie-plugin"
       ]
@@ -2375,7 +2375,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:07:15Z",
+      "updated": "2026-12-13T19:07:45Z",
       "topics": []
     },
     {
@@ -2485,7 +2485,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:50:47Z",
+      "updated": "2026-12-13T19:09:54Z",
       "topics": []
     },
     {
@@ -2496,7 +2496,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:51:01Z",
+      "updated": "2026-12-13T20:42:14Z",
       "topics": [
         "cargo",
         "dependency-management",
@@ -2513,7 +2513,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:59:30Z",
+      "updated": "2026-12-13T19:09:43Z",
       "topics": [
         "developer-tools",
         "documentation",
@@ -2536,11 +2536,11 @@
       "name": "queryflux",
       "url": "https://github.com/LIghtJUNction/queryflux",
       "description": "Multi-engine SQL query router in Rust—with routing, queuing, and sqlglot dialect translation",
-      "language": "Other",
+      "language": "Rust",
       "stars": 0,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-12T03:32:00Z",
+      "updated": "2026-12-13T20:39:25Z",
       "topics": []
     },
     {
@@ -2573,7 +2573,7 @@
       "stars": 0,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-12T03:19:40Z",
+      "updated": "2026-12-13T20:37:54Z",
       "topics": []
     },
     {
@@ -2692,11 +2692,11 @@
       "name": "SitePing",
       "url": "https://github.com/LIghtJUNction/SitePing",
       "description": "Drop-in visual feedback widget for websites. Pin comments directly on page elements — Shadow DOM isolated, framework-agnostic.",
-      "language": "Other",
+      "language": "TypeScript",
       "stars": 0,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-12T03:29:47Z",
+      "updated": "2026-12-13T20:38:00Z",
       "topics": []
     },
     {
@@ -2799,7 +2799,7 @@
       "stars": 17,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T17:06:42Z",
+      "updated": "2026-12-13T21:51:03Z",
       "topics": [
         "agent",
         "android",
@@ -2822,7 +2822,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:28:55Z",
+      "updated": "2026-12-13T19:10:17Z",
       "topics": []
     },
     {
@@ -2833,7 +2833,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:52:56Z",
+      "updated": "2026-12-13T19:13:38Z",
       "topics": []
     },
     {
@@ -2844,7 +2844,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:50:18Z",
+      "updated": "2026-12-13T21:41:26Z",
       "topics": []
     },
     {
@@ -3012,7 +3012,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:05:19Z",
+      "updated": "2026-12-13T19:08:15Z",
       "topics": []
     },
     {
@@ -3056,7 +3056,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:00:13Z",
+      "updated": "2026-12-13T19:06:45Z",
       "topics": []
     },
     {
@@ -3067,7 +3067,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T02:47:57Z",
+      "updated": "2026-12-13T19:06:49Z",
       "topics": []
     },
     {
@@ -3078,7 +3078,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:29:10Z",
+      "updated": "2026-12-13T19:10:32Z",
       "topics": []
     },
     {
@@ -3089,7 +3089,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:47:40Z",
+      "updated": "2026-12-13T19:10:24Z",
       "topics": []
     },
     {
@@ -3100,7 +3100,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:57:33Z",
+      "updated": "2026-12-13T19:07:25Z",
       "topics": []
     },
     {
@@ -3111,7 +3111,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:58:46Z",
+      "updated": "2026-12-13T19:08:54Z",
       "topics": []
     },
     {
@@ -3122,7 +3122,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:15:10Z",
+      "updated": "2026-12-13T19:09:39Z",
       "topics": []
     },
     {
@@ -3133,7 +3133,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:58:31Z",
+      "updated": "2026-12-13T19:08:34Z",
       "topics": []
     },
     {
@@ -3144,7 +3144,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:28:12Z",
+      "updated": "2026-12-13T19:08:50Z",
       "topics": []
     },
     {
@@ -3155,7 +3155,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:25:45Z",
+      "updated": "2026-12-13T19:10:09Z",
       "topics": []
     },
     {
@@ -3166,7 +3166,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:26:14Z",
+      "updated": "2026-12-13T19:06:52Z",
       "topics": []
     },
     {
@@ -3177,7 +3177,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:56:20Z",
+      "updated": "2026-12-13T19:07:37Z",
       "topics": []
     },
     {
@@ -3188,7 +3188,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:46:58Z",
+      "updated": "2026-12-13T19:07:14Z",
       "topics": [
         "ai",
         "api",
@@ -3209,7 +3209,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:33:30Z",
+      "updated": "2026-12-13T19:09:35Z",
       "topics": []
     },
     {
@@ -3220,7 +3220,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:57:18Z",
+      "updated": "2026-12-13T19:08:41Z",
       "topics": []
     },
     {
@@ -3231,7 +3231,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:30:08Z",
+      "updated": "2026-12-13T19:07:03Z",
       "topics": []
     },
     {
@@ -3256,7 +3256,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:01:39Z",
+      "updated": "2026-12-13T19:09:27Z",
       "topics": []
     },
     {
@@ -3278,7 +3278,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:59:16Z",
+      "updated": "2026-12-13T19:09:01Z",
       "topics": []
     },
     {
@@ -3289,7 +3289,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:31:05Z",
+      "updated": "2026-12-13T19:09:13Z",
       "topics": []
     },
     {
@@ -3300,7 +3300,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:32:33Z",
+      "updated": "2026-12-13T19:09:51Z",
       "topics": []
     },
     {
@@ -3311,7 +3311,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T11:51:50Z",
+      "updated": "2026-12-13T19:07:29Z",
       "topics": []
     },
     {
@@ -3333,7 +3333,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:55:43Z",
+      "updated": "2026-12-13T19:13:55Z",
       "topics": []
     },
     {
@@ -3344,7 +3344,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:30:37Z",
+      "updated": "2026-12-13T19:09:47Z",
       "topics": []
     },
     {
@@ -3355,7 +3355,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:24:47Z",
+      "updated": "2026-12-13T19:09:09Z",
       "topics": []
     },
     {
@@ -3366,7 +3366,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:29:54Z",
+      "updated": "2026-12-13T19:07:10Z",
       "topics": []
     },
     {
@@ -3377,7 +3377,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:55:50Z",
+      "updated": "2026-12-13T19:09:31Z",
       "topics": [
         "minecraft",
         "minecraft-launcher",
@@ -3395,7 +3395,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:14:27Z",
+      "updated": "2026-12-13T20:39:19Z",
       "topics": []
     },
     {
@@ -3406,7 +3406,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:25:16Z",
+      "updated": "2026-12-13T19:10:13Z",
       "topics": [
         "cgroups",
         "linux",
@@ -3426,7 +3426,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:29:39Z",
+      "updated": "2026-12-13T19:07:07Z",
       "topics": []
     },
     {
@@ -3437,7 +3437,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:51:16Z",
+      "updated": "2026-12-13T19:07:41Z",
       "topics": []
     },
     {
@@ -3448,7 +3448,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:32:47Z",
+      "updated": "2026-12-13T19:09:16Z",
       "topics": []
     },
     {
@@ -3459,7 +3459,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:57:04Z",
+      "updated": "2026-12-13T19:09:20Z",
       "topics": []
     },
     {
@@ -3470,7 +3470,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:56:58Z",
+      "updated": "2026-12-13T19:10:35Z",
       "topics": []
     },
     {
@@ -3492,7 +3492,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:33:16Z",
+      "updated": "2026-12-13T19:08:38Z",
       "topics": []
     },
     {
@@ -3514,7 +3514,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:29:24Z",
+      "updated": "2026-12-13T19:06:56Z",
       "topics": []
     },
     {
@@ -3525,7 +3525,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T04:46:28Z",
+      "updated": "2026-12-13T19:07:49Z",
       "topics": []
     },
     {
@@ -3536,7 +3536,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:56:49Z",
+      "updated": "2026-12-13T19:09:24Z",
       "topics": []
     },
     {
@@ -3547,7 +3547,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:13:59Z",
+      "updated": "2026-12-13T19:10:39Z",
       "topics": []
     },
     {
@@ -3558,7 +3558,7 @@
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:43:43Z",
+      "updated": "2026-12-13T19:08:22Z",
       "topics": [
         "linux",
         "macos",
@@ -3579,7 +3579,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:04:22Z",
+      "updated": "2026-12-13T19:08:27Z",
       "topics": []
     },
     {
@@ -3590,7 +3590,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:59:00Z",
+      "updated": "2026-12-13T19:09:05Z",
       "topics": []
     },
     {
@@ -3601,7 +3601,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T22:56:34Z",
+      "updated": "2026-12-13T19:08:45Z",
       "topics": [
         "ai-agents",
         "android",
@@ -3623,7 +3623,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:01:10Z",
+      "updated": "2026-12-13T19:10:05Z",
       "topics": [
         "zuse",
         "zuse-package"
@@ -3637,7 +3637,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-12T23:06:46Z",
+      "updated": "2026-12-13T19:06:59Z",
       "topics": []
     },
     {
