@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-15T22:31:39.832189+00:00",
+  "synced_at": "2026-12-16T22:27:52.895599+00:00",
   "projects": [
     {
       "name": "2048",
@@ -254,7 +254,7 @@
       "stars": 3,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-15T02:31:35Z",
+      "updated": "2026-12-16T17:54:31Z",
       "topics": []
     },
     {
@@ -787,11 +787,11 @@
       "name": "confluence2md",
       "url": "https://github.com/LIghtJUNction/confluence2md",
       "description": "Convert Confluence pages to clean, portable Markdown with images, draw.io diagrams, and PlantUML all included.",
-      "language": "Other",
+      "language": "Rust",
       "stars": 0,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-12T03:12:37Z",
+      "updated": "2026-12-16T21:21:29Z",
       "topics": []
     },
     {
@@ -868,7 +868,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-15T22:27:56Z",
+      "updated": "2026-12-16T22:23:48Z",
       "topics": []
     },
     {
@@ -920,7 +920,7 @@
       "url": "https://github.com/LIghtJUNction/douyin",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "language": "Rust",
-      "stars": 22,
+      "stars": 23,
       "fork": false,
       "archived": false,
       "updated": "2026-12-13T18:57:53Z",
@@ -1409,7 +1409,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-14T22:31:09Z",
+      "updated": "2026-12-15T22:31:41Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1766,10 +1766,10 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 251,
+      "stars": 252,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T19:14:03Z",
+      "updated": "2026-12-16T19:02:51Z",
       "topics": [
         "android",
         "android-root",
@@ -1791,7 +1791,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T21:08:12Z",
+      "updated": "2026-12-16T21:44:54Z",
       "topics": []
     },
     {
@@ -1817,7 +1817,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-15T18:34:46Z",
+      "updated": "2026-12-16T18:26:47Z",
       "topics": [
         "dns",
         "magicnet",
@@ -2070,7 +2070,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-15T22:20:18Z",
+      "updated": "2026-12-16T21:45:28Z",
       "topics": [
         "agent-skills",
         "canvas",
@@ -2108,7 +2108,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-15T22:16:38Z",
+      "updated": "2026-12-16T22:13:42Z",
       "topics": []
     },
     {
@@ -2456,6 +2456,17 @@
       "topics": []
     },
     {
+      "name": "pixel-mnist",
+      "url": "https://github.com/LIghtJUNction/pixel-mnist",
+      "description": "把 7,840 个权重写进视频的可见像素。逐帧还原、手写测试、从零训练 MNIST · 3-bit prototype classifier in video pixels.",
+      "language": "Python",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-16T03:59:17Z",
+      "topics": []
+    },
+    {
       "name": "pkgsite-mcp",
       "url": "https://github.com/LIghtJUNction/pkgsite-mcp",
       "description": "MCP server that exposes Go package and module documentation via the pkgsite tool, letting AI assistants look up Go docs locally.",
@@ -2574,6 +2585,17 @@
       "fork": true,
       "archived": false,
       "updated": "2026-12-13T20:37:54Z",
+      "topics": []
+    },
+    {
+      "name": "Retina",
+      "url": "https://github.com/LIghtJUNction/Retina",
+      "description": "回望 · 200 万个体的群体智能艺术实验。Rust / wgpu / WGSL · Interactive WebGPU colony",
+      "language": "Python",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-16T01:51:24Z",
       "topics": []
     },
     {
@@ -2707,7 +2729,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-15T02:34:06Z",
+      "updated": "2026-12-16T02:26:10Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2799,7 +2821,7 @@
       "stars": 18,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-15T11:06:21Z",
+      "updated": "2026-12-16T21:48:28Z",
       "topics": [
         "agent",
         "android",
@@ -3311,7 +3333,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T19:07:29Z",
+      "updated": "2026-12-16T14:51:28Z",
       "topics": []
     },
     {
