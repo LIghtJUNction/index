@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-16T22:27:52.895599+00:00",
+  "synced_at": "2026-12-17T22:28:18.967854+00:00",
   "projects": [
     {
       "name": "2048",
@@ -254,7 +254,7 @@
       "stars": 3,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-16T17:54:31Z",
+      "updated": "2026-12-17T09:23:16Z",
       "topics": []
     },
     {
@@ -827,7 +827,7 @@
       "url": "https://github.com/LIghtJUNction/cortexfs",
       "description": "“Everything is a file” for the AGI era — an agent framework masquerading as a POSIX file system for LLM context, memory, and reasoning.",
       "language": "Other",
-      "stars": 4,
+      "stars": 3,
       "fork": false,
       "archived": true,
       "updated": "2026-11-08T16:28:11Z",
@@ -868,7 +868,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-16T22:23:48Z",
+      "updated": "2026-12-17T22:24:01Z",
       "topics": []
     },
     {
@@ -1250,7 +1250,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-15T06:16:30Z",
+      "updated": "2026-12-17T08:25:03Z",
       "topics": []
     },
     {
@@ -1409,7 +1409,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-15T22:31:41Z",
+      "updated": "2026-12-16T22:27:56Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1766,7 +1766,7 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 252,
+      "stars": 253,
       "fork": false,
       "archived": false,
       "updated": "2026-12-16T19:02:51Z",
@@ -1817,7 +1817,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-16T18:26:47Z",
+      "updated": "2026-12-17T19:53:46Z",
       "topics": [
         "dns",
         "magicnet",
@@ -1879,7 +1879,7 @@
       "url": "https://github.com/LIghtJUNction/magpie-rs",
       "description": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
       "language": "Other",
-      "stars": 1,
+      "stars": 0,
       "fork": false,
       "archived": false,
       "updated": "2026-12-13T19:02:14Z",
@@ -1892,7 +1892,7 @@
       "url": "https://github.com/LIghtJUNction/markref",
       "description": "",
       "language": "Rust",
-      "stars": 1,
+      "stars": 0,
       "fork": false,
       "archived": false,
       "updated": "2026-12-13T19:01:08Z",
@@ -1939,7 +1939,7 @@
       "stars": 10,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T22:08:59Z",
+      "updated": "2026-12-17T12:11:49Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -1991,7 +1991,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-14T00:18:25Z",
+      "updated": "2026-12-17T20:05:38Z",
       "topics": [
         "sing-box"
       ]
@@ -2070,7 +2070,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-16T21:45:28Z",
+      "updated": "2026-12-17T12:41:20Z",
       "topics": [
         "agent-skills",
         "canvas",
@@ -2108,7 +2108,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-16T22:13:42Z",
+      "updated": "2026-12-17T20:08:33Z",
       "topics": []
     },
     {
@@ -2625,7 +2625,7 @@
       "url": "https://github.com/LIghtJUNction/RstrBot",
       "description": "",
       "language": "Other",
-      "stars": 1,
+      "stars": 0,
       "fork": false,
       "archived": false,
       "updated": "2026-12-13T19:02:02Z",
@@ -2641,7 +2641,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T19:04:16Z",
+      "updated": "2026-12-17T02:30:38Z",
       "topics": []
     },
     {
@@ -2729,7 +2729,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-16T02:26:10Z",
+      "updated": "2026-12-17T02:26:31Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2821,7 +2821,7 @@
       "stars": 18,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-16T21:48:28Z",
+      "updated": "2026-12-17T04:14:37Z",
       "topics": [
         "agent",
         "android",
@@ -2991,6 +2991,17 @@
       "fork": true,
       "archived": false,
       "updated": "2026-11-30T13:17:49Z",
+      "topics": []
+    },
+    {
+      "name": "video-shell",
+      "url": "https://github.com/LIghtJUNction/video-shell",
+      "description": "Memory-first video editing for agents. Cut, pipe RGB frames, undo, and export from a scriptable shell.",
+      "language": "Python",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-17T00:18:23Z",
       "topics": []
     },
     {
@@ -3660,6 +3671,17 @@
       "fork": false,
       "archived": false,
       "updated": "2026-12-13T19:06:59Z",
+      "topics": []
+    },
+    {
+      "name": "zzu-roam",
+      "url": "https://github.com/LIghtJUNction/zzu-roam",
+      "description": "漫游郑大 · 在郑州大学主楼与镜池之间步行、飞行，挑战穿越航线。A fan-made WebGL campus game.",
+      "language": "JavaScript",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-17T12:09:44Z",
       "topics": []
     },
     {
