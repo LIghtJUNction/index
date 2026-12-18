@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-17T22:28:18.967854+00:00",
+  "synced_at": "2026-12-18T22:27:53.000822+00:00",
   "projects": [
     {
       "name": "2048",
@@ -183,7 +183,7 @@
       "url": "https://github.com/LIghtJUNction/AliLoginCompat",
       "description": "Experimental LSPosed / Vector WUA compatibility module for selected Taobao and Idlefish security libraries",
       "language": "Java",
-      "stars": 2,
+      "stars": 3,
       "fork": false,
       "archived": false,
       "updated": "2026-12-13T19:08:03Z",
@@ -766,7 +766,7 @@
       "url": "https://github.com/LIghtJUNction/codex-sync",
       "description": "codex sync",
       "language": "Rust",
-      "stars": 1,
+      "stars": 0,
       "fork": false,
       "archived": false,
       "updated": "2026-12-13T18:58:53Z",
@@ -868,7 +868,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-17T22:24:01Z",
+      "updated": "2026-12-18T22:24:11Z",
       "topics": []
     },
     {
@@ -1152,6 +1152,17 @@
       "topics": []
     },
     {
+      "name": "foldmind",
+      "url": "https://github.com/LIghtJUNction/foldmind",
+      "description": "FoldMind: Adaptive-Depth Looped Transformer + Load-Execute-Store Neural CPU + LZ77/SharedBasis/zstd Compression",
+      "language": "Python",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-18T16:10:28Z",
+      "topics": []
+    },
+    {
       "name": "ft-syntax-highlight",
       "url": "https://github.com/LIghtJUNction/ft-syntax-highlight",
       "description": "Pure CSS syntax highlighter, no Javascript required. Includes built-in tooltips with UI themes and syntax highlighting themes",
@@ -1250,7 +1261,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-17T08:25:03Z",
+      "updated": "2026-12-18T03:54:45Z",
       "topics": []
     },
     {
@@ -1409,7 +1420,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-16T22:27:56Z",
+      "updated": "2026-12-17T22:28:20Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1553,7 +1564,7 @@
       "url": "https://github.com/LIghtJUNction/LightFlow",
       "description": "Code-defined AI workflow engine with node graphs, a developer CLI and Model Context Protocol (MCP) integration.",
       "language": "Rust",
-      "stars": 1,
+      "stars": 0,
       "fork": false,
       "archived": false,
       "updated": "2026-12-13T20:39:13Z",
@@ -1769,7 +1780,7 @@
       "stars": 253,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-16T19:02:51Z",
+      "updated": "2026-12-18T17:39:00Z",
       "topics": [
         "android",
         "android-root",
@@ -1817,7 +1828,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-17T19:53:46Z",
+      "updated": "2026-12-18T12:30:54Z",
       "topics": [
         "dns",
         "magicnet",
@@ -1939,7 +1950,7 @@
       "stars": 10,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-17T12:11:49Z",
+      "updated": "2026-12-18T03:19:54Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -2070,7 +2081,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-17T12:41:20Z",
+      "updated": "2026-12-18T01:10:51Z",
       "topics": [
         "agent-skills",
         "canvas",
@@ -2108,7 +2119,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-17T20:08:33Z",
+      "updated": "2026-12-18T04:23:34Z",
       "topics": []
     },
     {
@@ -2634,17 +2645,6 @@
       ]
     },
     {
-      "name": "rstrbot-implementation",
-      "url": "https://github.com/LIghtJUNction/rstrbot-implementation",
-      "description": "Generated implementation for the RstrBot recipe project",
-      "language": "Rust",
-      "stars": 0,
-      "fork": false,
-      "archived": false,
-      "updated": "2026-12-17T02:30:38Z",
-      "topics": []
-    },
-    {
       "name": "rurima",
       "url": "https://github.com/LIghtJUNction/rurima",
       "description": "Run docker & LXC images without docker or LXC program, without kernel features support, even without root privileges!",
@@ -2729,7 +2729,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-17T02:26:31Z",
+      "updated": "2026-12-18T02:27:17Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2818,10 +2818,10 @@
       "url": "https://github.com/LIghtJUNction/ssmcp",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "language": "Rust",
-      "stars": 18,
+      "stars": 19,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-17T04:14:37Z",
+      "updated": "2026-12-18T11:37:29Z",
       "topics": [
         "agent",
         "android",
@@ -2855,7 +2855,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T19:13:38Z",
+      "updated": "2026-12-18T15:31:07Z",
       "topics": []
     },
     {
@@ -2997,11 +2997,11 @@
       "name": "video-shell",
       "url": "https://github.com/LIghtJUNction/video-shell",
       "description": "Memory-first video editing for agents. Cut, pipe RGB frames, undo, and export from a scriptable shell.",
-      "language": "Python",
+      "language": "Rust",
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-17T00:18:23Z",
+      "updated": "2026-12-18T16:58:29Z",
       "topics": []
     },
     {
@@ -3016,14 +3016,14 @@
       "topics": []
     },
     {
-      "name": "weyriva-shell",
-      "url": "https://github.com/LIghtJUNction/weyriva-shell",
-      "description": "A fluid, extensible Wayland desktop shell built around niri.",
-      "language": "Rust",
+      "name": "water.cpp",
+      "url": "https://github.com/LIghtJUNction/water.cpp",
+      "description": "C++17 spectral water renderer · silver, shoal and amber",
+      "language": "C++",
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T18:58:57Z",
+      "updated": "2026-12-18T04:58:05Z",
       "topics": []
     },
     {
