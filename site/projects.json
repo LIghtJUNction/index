@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-20T21:16:45.701345+00:00",
+  "synced_at": "2026-12-20T22:29:49.585615+00:00",
   "projects": [
     {
       "name": "2048",
@@ -868,7 +868,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:15:11Z",
+      "updated": "2026-12-20T22:25:15Z",
       "topics": []
     },
     {
@@ -1126,7 +1126,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T20:55:19Z",
+      "updated": "2026-12-20T21:42:35Z",
       "topics": []
     },
     {
@@ -1166,7 +1166,7 @@
       "name": "ft-syntax-highlight",
       "url": "https://github.com/LIghtJUNction/ft-syntax-highlight",
       "description": "Pure CSS syntax highlighter, no Javascript required. Includes built-in tooltips with UI themes and syntax highlighting themes",
-      "language": "Other",
+      "language": "CSS",
       "stars": 0,
       "fork": true,
       "archived": false,
@@ -1177,7 +1177,7 @@
       "name": "fts-engine",
       "url": "https://github.com/LIghtJUNction/fts-engine",
       "description": "Modular full-text search engine in Go with pluggable indexes, filters, and customizable text processing pipelines. You can instantly index your docs (trie, n-grams, HAMT), apply probabilistic filters, and experimenting with search performance via interactive CUI.",
-      "language": "Other",
+      "language": "Go",
       "stars": 0,
       "fork": true,
       "archived": false,
@@ -1420,7 +1420,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:15:16Z",
+      "updated": "2026-12-20T21:16:46Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1523,7 +1523,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T20:51:11Z",
+      "updated": "2026-12-20T21:52:55Z",
       "topics": []
     },
     {
@@ -1608,7 +1608,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T18:58:27Z",
+      "updated": "2026-12-20T21:57:06Z",
       "topics": []
     },
     {
@@ -1619,7 +1619,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-13T18:58:31Z",
+      "updated": "2026-12-20T21:56:36Z",
       "topics": []
     },
     {
@@ -1722,6 +1722,17 @@
       "topics": []
     },
     {
+      "name": "localcite",
+      "url": "https://github.com/LIghtJUNction/localcite",
+      "description": "Native GTK4 Linux reference manager: local SQLite, RIS/ENW/BibTeX, no login or cloud",
+      "language": "Python",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-20T21:35:43Z",
+      "topics": []
+    },
+    {
       "name": "LsposedModuleModel",
       "url": "https://github.com/LIghtJUNction/LsposedModuleModel",
       "description": "lsposed模块模板",
@@ -1780,7 +1791,7 @@
       "stars": 255,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T20:45:35Z",
+      "updated": "2026-12-20T21:22:19Z",
       "topics": [
         "android",
         "android-root",
@@ -2011,7 +2022,7 @@
       "name": "minimind",
       "url": "https://github.com/LIghtJUNction/minimind",
       "description": "🧠 Train a 64M-parameter LLM from scratch in just 2h!",
-      "language": "Other",
+      "language": "Python",
       "stars": 0,
       "fork": true,
       "archived": false,
@@ -2022,7 +2033,7 @@
       "name": "minimind-o",
       "url": "https://github.com/LIghtJUNction/minimind-o",
       "description": "🎙️ 「大模型」从0训练0.1B能听能说能看的全模态Omni模型！A 0.1B Omni model trained from scratch, capable of listening, speaking, and seeing!",
-      "language": "Other",
+      "language": "Python",
       "stars": 0,
       "fork": true,
       "archived": false,
@@ -3344,7 +3355,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T18:48:59Z",
+      "updated": "2026-12-20T21:28:10Z",
       "topics": []
     },
     {
