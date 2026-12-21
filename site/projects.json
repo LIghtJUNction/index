@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-20T22:29:49.585615+00:00",
+  "synced_at": "2026-12-21T22:28:04.164838+00:00",
   "projects": [
     {
       "name": "2048",
@@ -244,17 +244,6 @@
       "fork": true,
       "archived": false,
       "updated": "2026-12-20T18:50:52Z",
-      "topics": []
-    },
-    {
-      "name": "android-mcp",
-      "url": "https://github.com/LIghtJUNction/android-mcp",
-      "description": "Android MCP host with on-device controls, accessibility tools and opt-in APK plugins",
-      "language": "Java",
-      "stars": 3,
-      "fork": false,
-      "archived": false,
-      "updated": "2026-12-20T20:55:55Z",
       "topics": []
     },
     {
@@ -602,7 +591,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:15:11Z",
+      "updated": "2026-12-21T06:39:28Z",
       "topics": [
         "bilibili",
         "cli",
@@ -736,7 +725,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T18:48:56Z",
+      "updated": "2026-12-21T03:27:55Z",
       "topics": []
     },
     {
@@ -868,7 +857,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T22:25:15Z",
+      "updated": "2026-12-21T22:25:16Z",
       "topics": []
     },
     {
@@ -920,7 +909,7 @@
       "url": "https://github.com/LIghtJUNction/douyin",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "language": "Rust",
-      "stars": 23,
+      "stars": 24,
       "fork": false,
       "archived": false,
       "updated": "2026-12-20T21:12:48Z",
@@ -1126,7 +1115,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:42:35Z",
+      "updated": "2026-12-21T01:01:34Z",
       "topics": []
     },
     {
@@ -1261,7 +1250,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:13:12Z",
+      "updated": "2026-12-21T00:52:51Z",
       "topics": []
     },
     {
@@ -1420,7 +1409,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:16:46Z",
+      "updated": "2026-12-20T22:29:50Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1523,7 +1512,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:52:55Z",
+      "updated": "2026-12-21T03:15:17Z",
       "topics": []
     },
     {
@@ -1567,7 +1556,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:15:17Z",
+      "updated": "2026-12-21T01:22:53Z",
       "topics": [
         "agent",
         "ai-agents",
@@ -1663,7 +1652,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:13:14Z",
+      "updated": "2026-12-21T01:18:45Z",
       "topics": []
     },
     {
@@ -1788,10 +1777,10 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 255,
+      "stars": 256,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:22:19Z",
+      "updated": "2026-12-21T18:50:36Z",
       "topics": [
         "android",
         "android-root",
@@ -1813,7 +1802,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T20:44:11Z",
+      "updated": "2026-12-21T18:25:02Z",
       "topics": []
     },
     {
@@ -1839,7 +1828,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T18:49:02Z",
+      "updated": "2026-12-21T06:42:30Z",
       "topics": [
         "dns",
         "magicnet",
@@ -1958,7 +1947,7 @@
       "url": "https://github.com/LIghtJUNction/mechrevo-drivers",
       "description": "Community Linux DKMS drivers for MECHREVO (机械革命) laptops, based on TUXEDO drivers. See the model-by-model support table.",
       "language": "Python",
-      "stars": 12,
+      "stars": 13,
       "fork": false,
       "archived": false,
       "updated": "2026-12-20T18:35:01Z",
@@ -2013,7 +2002,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:13:18Z",
+      "updated": "2026-12-21T03:13:29Z",
       "topics": [
         "sing-box"
       ]
@@ -2092,7 +2081,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T18:34:58Z",
+      "updated": "2026-12-21T17:07:37Z",
       "topics": [
         "agent-skills",
         "canvas",
@@ -2130,7 +2119,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-20T16:17:05Z",
+      "updated": "2026-12-21T20:27:52Z",
       "topics": []
     },
     {
@@ -2236,7 +2225,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T20:57:47Z",
+      "updated": "2026-12-21T03:25:26Z",
       "topics": [
         "csharp",
         "game-testing",
@@ -2252,7 +2241,7 @@
       "url": "https://github.com/LIghtJUNction/OniMods",
       "description": "Token Not Included mods and developer tools: OniMcp, the onim modding CLI, multiplayer tooling and experimental simulation work.",
       "language": "C#",
-      "stars": 30,
+      "stars": 32,
       "fork": false,
       "archived": false,
       "updated": "2026-12-20T18:34:30Z",
@@ -2529,7 +2518,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T18:49:34Z",
+      "updated": "2026-12-21T01:09:19Z",
       "topics": [
         "cargo",
         "dependency-management",
@@ -2718,7 +2707,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-20T20:59:27Z",
+      "updated": "2026-12-21T18:22:33Z",
       "topics": []
     },
     {
@@ -2740,7 +2729,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T02:26:21Z",
+      "updated": "2026-12-21T02:29:02Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2810,7 +2799,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:02:08Z",
+      "updated": "2026-12-21T03:10:13Z",
       "topics": []
     },
     {
@@ -2829,10 +2818,10 @@
       "url": "https://github.com/LIghtJUNction/ssmcp",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "language": "Rust",
-      "stars": 19,
+      "stars": 20,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T18:39:51Z",
+      "updated": "2026-12-21T22:20:15Z",
       "topics": [
         "agent",
         "android",
@@ -2877,7 +2866,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T15:56:54Z",
+      "updated": "2026-12-21T01:00:42Z",
       "topics": []
     },
     {
@@ -3111,7 +3100,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:13:30Z",
+      "updated": "2026-12-21T03:14:10Z",
       "topics": []
     },
     {
@@ -3188,7 +3177,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:13:36Z",
+      "updated": "2026-12-21T03:15:05Z",
       "topics": []
     },
     {
