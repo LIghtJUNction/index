@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-22T22:28:15.080605+00:00",
+  "synced_at": "2026-12-23T22:28:01.411406+00:00",
   "projects": [
     {
       "name": "2048",
@@ -427,10 +427,10 @@
       "url": "https://github.com/LIghtJUNction/asl-ksu",
       "description": "AndroidSubSystem4Linux runs a GNU/Linux userspace on rooted arm64 Android with Termux and Rurima.",
       "language": "Shell",
-      "stars": 59,
+      "stars": 58,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:12:47Z",
+      "updated": "2026-12-23T05:49:39Z",
       "topics": [
         "android",
         "android-root",
@@ -879,7 +879,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T22:25:19Z",
+      "updated": "2026-12-23T22:24:42Z",
       "topics": []
     },
     {
@@ -1272,7 +1272,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-21T00:52:51Z",
+      "updated": "2026-12-23T08:48:47Z",
       "topics": []
     },
     {
@@ -1431,7 +1431,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-21T22:28:05Z",
+      "updated": "2026-12-22T22:28:15Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1799,10 +1799,10 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 258,
+      "stars": 257,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T20:14:18Z",
+      "updated": "2026-12-23T17:04:38Z",
       "topics": [
         "android",
         "android-root",
@@ -1824,7 +1824,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T20:12:41Z",
+      "updated": "2026-12-23T22:25:49Z",
       "topics": []
     },
     {
@@ -1850,7 +1850,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T18:29:17Z",
+      "updated": "2026-12-23T18:29:33Z",
       "topics": [
         "dns",
         "magicnet",
@@ -1899,7 +1899,7 @@
       "stars": 4,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:15:17Z",
+      "updated": "2026-12-23T05:52:29Z",
       "topics": [
         "context-management",
         "magpie",
@@ -2002,7 +2002,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T05:20:47Z",
+      "updated": "2026-12-23T22:25:41Z",
       "topics": []
     },
     {
@@ -2141,7 +2141,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-22T17:17:03Z",
+      "updated": "2026-12-23T22:10:00Z",
       "topics": []
     },
     {
@@ -2247,7 +2247,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T05:01:01Z",
+      "updated": "2026-12-23T05:50:03Z",
       "topics": [
         "csharp",
         "game-testing",
@@ -2373,7 +2373,7 @@
       "stars": 3,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T21:08:52Z",
+      "updated": "2026-12-23T06:22:48Z",
       "topics": [
         "magpie-plugin"
       ]
@@ -2529,7 +2529,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T21:13:24Z",
+      "updated": "2026-12-23T05:19:06Z",
       "topics": []
     },
     {
@@ -2729,7 +2729,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-21T18:22:33Z",
+      "updated": "2026-12-23T05:14:12Z",
       "topics": []
     },
     {
@@ -2751,7 +2751,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T02:28:28Z",
+      "updated": "2026-12-23T02:28:22Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2840,10 +2840,10 @@
       "url": "https://github.com/LIghtJUNction/ssmcp",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "language": "Rust",
-      "stars": 21,
+      "stars": 22,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T21:59:12Z",
+      "updated": "2026-12-23T22:24:04Z",
       "topics": [
         "agent",
         "android",
@@ -2863,7 +2863,7 @@
       "url": "https://github.com/LIghtJUNction/ssmcp-android-unix",
       "description": "Independent pinned Unix runtime companion for SSMCP on ARM64 Android",
       "language": "Shell",
-      "stars": 0,
+      "stars": 1,
       "fork": false,
       "archived": false,
       "updated": "2026-12-22T21:55:54Z",
@@ -2903,7 +2903,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T22:24:45Z",
+      "updated": "2026-12-23T07:48:27Z",
       "topics": []
     },
     {
@@ -2914,7 +2914,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T21:08:54Z",
+      "updated": "2026-12-23T06:24:58Z",
       "topics": []
     },
     {
@@ -3049,7 +3049,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-20T20:51:28Z",
+      "updated": "2026-12-23T19:33:21Z",
       "topics": []
     },
     {
@@ -3671,7 +3671,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T06:57:28Z",
+      "updated": "2026-12-23T05:56:57Z",
       "topics": []
     },
     {
