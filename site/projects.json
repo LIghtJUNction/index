@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-24T22:27:57.327335+00:00",
+  "synced_at": "2026-12-25T22:28:37.030666+00:00",
   "projects": [
     {
       "name": ".github",
@@ -890,7 +890,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-24T22:24:33Z",
+      "updated": "2026-12-25T22:24:48Z",
       "topics": []
     },
     {
@@ -1283,7 +1283,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-23T23:12:39Z",
+      "updated": "2026-12-25T08:59:06Z",
       "topics": []
     },
     {
@@ -1442,7 +1442,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-23T22:28:02Z",
+      "updated": "2026-12-24T22:27:58Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1810,10 +1810,10 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 258,
+      "stars": 259,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-24T17:09:24Z",
+      "updated": "2026-12-25T10:09:12Z",
       "topics": [
         "android",
         "android-root",
@@ -1835,7 +1835,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-24T13:16:26Z",
+      "updated": "2026-12-25T19:14:09Z",
       "topics": []
     },
     {
@@ -1861,7 +1861,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-24T12:31:31Z",
+      "updated": "2026-12-25T18:28:30Z",
       "topics": [
         "dns",
         "magicnet",
@@ -1983,7 +1983,7 @@
       "stars": 13,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T12:36:28Z",
+      "updated": "2026-12-25T07:36:14Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -2013,7 +2013,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-24T22:26:33Z",
+      "updated": "2026-12-25T06:55:43Z",
       "topics": []
     },
     {
@@ -2152,7 +2152,7 @@
       "stars": 3,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-24T21:22:49Z",
+      "updated": "2026-12-25T07:41:17Z",
       "topics": []
     },
     {
@@ -2329,7 +2329,7 @@
       "stars": 0,
       "fork": true,
       "archived": false,
-      "updated": "2026-09-30T13:34:57Z",
+      "updated": "2026-12-25T01:55:27Z",
       "topics": []
     },
     {
@@ -2762,7 +2762,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-24T02:27:49Z",
+      "updated": "2026-12-25T02:28:05Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2851,10 +2851,10 @@
       "url": "https://github.com/LIghtJUNction/ssmcp",
       "description": "Self-hostable Model Context Protocol (MCP) gateway and CLI for sharing selected files, commands and local MCP services across devices, with LAN file transfers and relay fallback.",
       "language": "Rust",
-      "stars": 26,
+      "stars": 28,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-24T20:46:38Z",
+      "updated": "2026-12-25T07:34:38Z",
       "topics": [
         "agent",
         "android",
@@ -2877,7 +2877,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-24T22:15:00Z",
+      "updated": "2026-12-25T00:34:05Z",
       "topics": []
     },
     {
@@ -2895,11 +2895,11 @@
       "name": "ssmcp-orca",
       "url": "https://github.com/LIghtJUNction/ssmcp-orca",
       "description": "Native Orca plugin for Secure Sharing MCP (SSMCP)",
-      "language": "Python",
+      "language": "TypeScript",
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-22T21:08:56Z",
+      "updated": "2026-12-24T22:54:58Z",
       "topics": [
         "mcp",
         "orca-plugin",
@@ -2925,7 +2925,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-24T18:38:34Z",
+      "updated": "2026-12-25T07:34:19Z",
       "topics": []
     },
     {
@@ -2936,7 +2936,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-24T20:47:17Z",
+      "updated": "2026-12-24T23:40:59Z",
       "topics": []
     },
     {
