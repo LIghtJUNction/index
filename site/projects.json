@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-27T22:28:22.265262+00:00",
+  "synced_at": "2026-12-28T22:27:48.688186+00:00",
   "projects": [
     {
       "name": ".github",
@@ -65,7 +65,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-27T22:22:35Z",
+      "updated": "2026-12-28T06:52:40Z",
       "topics": []
     },
     {
@@ -75,7 +75,7 @@
       "language": "HTML",
       "stars": 0,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "updated": "2026-12-27T09:19:48Z",
       "topics": []
     },
@@ -676,7 +676,7 @@
       "url": "https://github.com/LIghtJUNction/BFM_config-",
       "description": "config for clash meta (mihomo ) | clash verge (pc and android) |box for magsik|kernelsu|apatch (need root)(透明proxy)   | DNS 泄露已解决 | 点击下方链接跳转至自定义rule仓库",
       "language": "Shell",
-      "stars": 32,
+      "stars": 31,
       "fork": true,
       "archived": true,
       "updated": "2025-11-15T22:40:15Z",
@@ -824,7 +824,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-23T23:12:22Z",
+      "updated": "2026-12-28T03:28:38Z",
       "topics": []
     },
     {
@@ -967,7 +967,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-27T22:25:16Z",
+      "updated": "2026-12-28T22:26:27Z",
       "topics": []
     },
     {
@@ -1519,7 +1519,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-26T22:27:43Z",
+      "updated": "2026-12-27T22:28:23Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1887,10 +1887,10 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 260,
+      "stars": 261,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-27T17:05:17Z",
+      "updated": "2026-12-28T17:08:34Z",
       "topics": [
         "android",
         "android-root",
@@ -1912,7 +1912,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-27T19:14:25Z",
+      "updated": "2026-12-28T19:14:55Z",
       "topics": []
     },
     {
@@ -1938,7 +1938,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-27T18:27:32Z",
+      "updated": "2026-12-28T18:29:11Z",
       "topics": [
         "dns",
         "magicnet",
@@ -2060,7 +2060,7 @@
       "stars": 13,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-26T06:53:45Z",
+      "updated": "2026-12-28T00:16:49Z",
       "topics": [
         "dkms",
         "kernel-modules",
@@ -2112,7 +2112,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-26T00:21:47Z",
+      "updated": "2026-12-28T00:14:41Z",
       "topics": [
         "sing-box"
       ]
@@ -2229,7 +2229,7 @@
       "stars": 4,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-27T08:54:00Z",
+      "updated": "2026-12-28T13:46:33Z",
       "topics": []
     },
     {
@@ -2839,7 +2839,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-27T02:28:12Z",
+      "updated": "2026-12-28T02:29:17Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2931,7 +2931,7 @@
       "stars": 32,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-27T13:28:18Z",
+      "updated": "2026-12-28T11:07:36Z",
       "topics": [
         "agent",
         "android",
