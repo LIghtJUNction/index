@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-29T22:28:01.082045+00:00",
+  "synced_at": "2026-12-30T22:27:50.176694+00:00",
   "projects": [
     {
       "name": ".github",
@@ -967,7 +967,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-29T22:25:25Z",
+      "updated": "2026-12-30T22:25:02Z",
       "topics": []
     },
     {
@@ -1019,7 +1019,7 @@
       "url": "https://github.com/LIghtJUNction/douyin",
       "description": "Rust 抖音命令行工具（douyin-cli）：搜索作品、导出评论、下载媒体、离线分析，并提供 OpenAPI 客户端和 MCP 服务。",
       "language": "Rust",
-      "stars": 24,
+      "stars": 25,
       "fork": false,
       "archived": false,
       "updated": "2026-12-23T23:36:14Z",
@@ -1519,7 +1519,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-28T22:27:49Z",
+      "updated": "2026-12-29T22:28:02Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1890,7 +1890,7 @@
       "stars": 261,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-29T17:05:27Z",
+      "updated": "2026-12-30T17:28:39Z",
       "topics": [
         "android",
         "android-root",
@@ -1912,7 +1912,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-29T19:15:27Z",
+      "updated": "2026-12-30T19:15:07Z",
       "topics": []
     },
     {
@@ -1938,7 +1938,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-29T18:31:07Z",
+      "updated": "2026-12-30T18:29:30Z",
       "topics": [
         "dns",
         "magicnet",
@@ -2090,7 +2090,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-29T04:41:22Z",
+      "updated": "2026-12-30T11:39:09Z",
       "topics": []
     },
     {
@@ -2229,7 +2229,7 @@
       "stars": 4,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-29T21:17:37Z",
+      "updated": "2026-12-30T14:51:40Z",
       "topics": []
     },
     {
@@ -2351,7 +2351,7 @@
       "url": "https://github.com/LIghtJUNction/OniMods",
       "description": "Token Not Included mods and developer tools: OniMcp, the onim modding CLI, multiplayer tooling and experimental simulation work.",
       "language": "C#",
-      "stars": 33,
+      "stars": 35,
       "fork": false,
       "archived": false,
       "updated": "2026-12-26T00:27:44Z",
@@ -2397,6 +2397,26 @@
       "archived": false,
       "updated": "2026-12-20T20:58:47Z",
       "topics": []
+    },
+    {
+      "name": "opentrade-protocol",
+      "url": "https://github.com/LIghtJUNction/opentrade-protocol",
+      "description": "Universal Full-Duplex Strictly-Causal Trading Protocol, Bidirectional Streaming, Risk Projection Standard & Broker Interfaces (NumPy-only)",
+      "language": "Python",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-29T23:55:15Z",
+      "topics": [
+        "causal",
+        "full-duplex",
+        "protocol",
+        "quant",
+        "risk-management",
+        "standard",
+        "streaming",
+        "trading"
+      ]
     },
     {
       "name": "Operit",
@@ -2788,6 +2808,17 @@
       "topics": []
     },
     {
+      "name": "satori",
+      "url": "https://github.com/LIghtJUNction/satori",
+      "description": "Zero-Matrix, Zero-Tensor, Zero-NN Causal Insight Engine in C++20 with pure-kernel Lean 4 formal proofs",
+      "language": "C++",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-30T16:16:15Z",
+      "topics": []
+    },
+    {
       "name": "SeliMirror",
       "url": "https://github.com/LIghtJUNction/SeliMirror",
       "description": " A KernelPatch module that provides a baseline SELinux policy view for Android userspace queries.",
@@ -2839,7 +2870,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-29T02:40:24Z",
+      "updated": "2026-12-30T02:28:20Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2931,7 +2962,7 @@
       "stars": 32,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-29T13:30:02Z",
+      "updated": "2026-12-30T13:04:24Z",
       "topics": [
         "agent",
         "android",
@@ -2954,7 +2985,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-26T10:10:46Z",
+      "updated": "2026-12-30T11:18:18Z",
       "topics": []
     },
     {
@@ -3002,7 +3033,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-29T04:00:00Z",
+      "updated": "2026-12-30T14:11:36Z",
       "topics": []
     },
     {
@@ -3013,7 +3044,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-29T04:36:42Z",
+      "updated": "2026-12-30T11:47:22Z",
       "topics": []
     },
     {
@@ -3159,7 +3190,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-26T00:28:06Z",
+      "updated": "2026-12-30T19:47:18Z",
       "topics": []
     },
     {
