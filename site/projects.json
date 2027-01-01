@@ -1,6 +1,6 @@
 {
   "owner": "LIghtJUNction",
-  "synced_at": "2026-12-31T22:27:39.484355+00:00",
+  "synced_at": "2027-01-01T22:28:02.404595+00:00",
   "projects": [
     {
       "name": ".github",
@@ -65,7 +65,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-31T12:25:38Z",
+      "updated": "2027-01-01T02:04:05Z",
       "topics": []
     },
     {
@@ -98,7 +98,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-31T12:25:44Z",
+      "updated": "2027-01-01T02:03:15Z",
       "topics": []
     },
     {
@@ -898,7 +898,7 @@
       "url": "https://github.com/LIghtJUNction/coolapk-cli",
       "description": "Rust command-line client for Coolapk (酷安). Search and browse content, sign in and publish posts with structured JSON output.",
       "language": "Rust",
-      "stars": 8,
+      "stars": 9,
       "fork": false,
       "archived": false,
       "updated": "2026-12-23T23:24:06Z",
@@ -967,7 +967,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-31T22:25:44Z",
+      "updated": "2027-01-01T22:26:18Z",
       "topics": []
     },
     {
@@ -1393,7 +1393,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-26T00:21:59Z",
+      "updated": "2027-01-01T01:23:11Z",
       "topics": [
         "webmcp"
       ]
@@ -1519,7 +1519,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-30T22:27:51Z",
+      "updated": "2026-12-31T22:27:40Z",
       "topics": [
         "github-pages",
         "open-source",
@@ -1887,10 +1887,10 @@
       "url": "https://github.com/LIghtJUNction/MagicNet",
       "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
       "language": "Python",
-      "stars": 262,
+      "stars": 261,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-31T05:10:00Z",
+      "updated": "2027-01-01T17:03:35Z",
       "topics": [
         "android",
         "android-root",
@@ -1912,7 +1912,7 @@
       "stars": 2,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-31T19:14:34Z",
+      "updated": "2027-01-01T13:15:19Z",
       "topics": []
     },
     {
@@ -1938,7 +1938,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-31T18:28:20Z",
+      "updated": "2027-01-01T12:31:38Z",
       "topics": [
         "dns",
         "magicnet",
@@ -2112,7 +2112,7 @@
       "stars": 12,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-31T20:05:13Z",
+      "updated": "2027-01-01T20:11:50Z",
       "topics": [
         "sing-box"
       ]
@@ -2159,6 +2159,17 @@
       "fork": true,
       "archived": false,
       "updated": "2025-12-10T15:33:40Z",
+      "topics": []
+    },
+    {
+      "name": "monad-2.5d",
+      "url": "https://github.com/LIghtJUNction/monad-2.5d",
+      "description": "MONAD · 灵裂 — 2.5D Pheromone-Driven Evolutionary RL & Artificial Life Sandbox",
+      "language": "TypeScript",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2027-01-01T18:00:43Z",
       "topics": []
     },
     {
@@ -2229,7 +2240,7 @@
       "stars": 5,
       "fork": true,
       "archived": false,
-      "updated": "2026-12-31T17:28:03Z",
+      "updated": "2027-01-01T21:46:51Z",
       "topics": []
     },
     {
@@ -2317,6 +2328,17 @@
       "topics": []
     },
     {
+      "name": "oni-token-map",
+      "url": "https://github.com/LIghtJUNction/oni-token-map",
+      "description": "Strict 1-to-1 Oxygen Not Included (ONI) Wiki Item <-> Single BPE Token mapping table (o200k_base & cl100k_base) with queryable CLI, Python API, wiki descriptions & gameplay tips.",
+      "language": "Python",
+      "stars": 1,
+      "fork": false,
+      "archived": false,
+      "updated": "2027-01-01T16:23:00Z",
+      "topics": []
+    },
+    {
       "name": "oni_multiplayer_fork",
       "url": "https://github.com/LIghtJUNction/oni_multiplayer_fork",
       "description": "Oxygen Not Included multiplayer mod. ",
@@ -2354,7 +2376,7 @@
       "stars": 36,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-26T00:27:44Z",
+      "updated": "2027-01-01T17:08:18Z",
       "topics": [
         "csharp",
         "mcp",
@@ -2870,7 +2892,7 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-31T02:28:17Z",
+      "updated": "2027-01-01T02:28:51Z",
       "topics": [
         "agent-skills",
         "codex",
@@ -2962,7 +2984,7 @@
       "stars": 32,
       "fork": false,
       "archived": false,
-      "updated": "2026-12-31T02:56:59Z",
+      "updated": "2027-01-01T12:22:34Z",
       "topics": [
         "agent",
         "android",
